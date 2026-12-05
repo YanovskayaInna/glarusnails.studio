@@ -383,11 +383,14 @@ html,body{height:100%;background:#0f0b09;overflow:hidden}
 .b2 .arcbox{position:relative}
 .b2 .mk{display:none}
 .b2 .anav{display:flex;position:absolute;left:0;right:0;align-items:center;justify-content:center;gap:22px}
+.b2 .anav button{display:none!important}
+.b2 .mpin{position:relative;margin:8px -22px 0}
+.b2 .mpin>.arc{margin:0}
 .b2 .anav button{width:52px;height:52px;border-radius:50%;border:1px solid var(--gold);background:rgba(255,252,247,.5);color:var(--ink);font:400 20px/1 Jost,sans-serif;cursor:pointer;transition:background .4s,box-shadow .4s}
 .b2 .anav button:hover,.b2 .anav button:focus-visible{background:#2a1d17;color:var(--cream);box-shadow:0 0 18px 2px rgba(212,180,120,.4);outline:none}
 .b2 .cnt{font:500 13px/1 Jost,sans-serif;letter-spacing:.2em;color:var(--mut)}
 .b2 .cnt b{font-weight:500;color:var(--pinkd)}
-.b2 .it{padding:0 20px 0 54px}
+.b2 .it{padding:0 44px 0 54px}
 .b2 .it h3{font-size:32px}
 .b2 .it p{font-size:17.5px;line-height:1.55}
 .b2 .it .ln{margin:12px 0;width:40px}
@@ -1030,9 +1033,9 @@ html,body{height:100%;background:#0f0b09;overflow:hidden}
 .b9 .kt-l3{display:none}
 .b9 .kt-ft{margin:0 18px;flex-direction:column;align-items:center;text-align:center;gap:26px;padding:34px 0 36px}
 .b9 .kt-fn{order:-1;flex-direction:column;align-items:stretch;gap:0;width:100%;counter-reset:f}
-.b9 .kt-fn a{display:flex;justify-content:center;align-items:baseline;gap:12px;padding:12px 0 10px;border-bottom:1px solid rgba(160,124,84,.25);font:400 29px/1.05 "Cormorant Garamond",serif;text-transform:uppercase;letter-spacing:.03em;color:var(--ink)}
+.b9 .kt-fn a{display:flex;justify-content:center;align-items:baseline;padding:8px 0 7px;border-bottom:1px solid rgba(160,124,84,.2);font:400 19px/1.1 "Cormorant Garamond",serif;text-transform:uppercase;letter-spacing:.06em;color:var(--ink)}
 .b9 .kt-fn a:first-child{border-top:1px solid rgba(160,124,84,.25)}
-.b9 .kt-fn a::before{counter-increment:f;content:"0" counter(f);font:500 11px/1 Jost,sans-serif;letter-spacing:.14em;color:var(--pinkd);transform:translateY(-12px)}
+.b9 .kt-fn a::before{display:none;content:none;font:500 11px/1 Jost,sans-serif;letter-spacing:.14em;color:var(--pinkd);transform:translateY(-12px)}
 .b9 .kt-fl{justify-content:center}
 .b9 .kt-fl span{white-space:normal;font-size:13.5px}
 .b9 .kt-fr{flex-wrap:wrap;justify-content:center;white-space:normal;gap:10px 22px;font-size:14px}
@@ -1064,7 +1067,7 @@ html,body{height:100%;background:#0f0b09;overflow:hidden}
 .b2,.b3,.b4,.b5,.b6,.b7,.b8,.b9{position:relative}
 .b2::before,.b3::before,.b4::before,.b5::before,.b6::before,.b7::before,.b8::before,.b9::before{content:"";position:absolute;z-index:6;left:8%;right:8%;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(201,164,108,.85) 30%,rgba(228,203,156,1) 50%,rgba(201,164,108,.85) 70%,transparent);pointer-events:none}
 .b2::after,.b3::after,.b4::after,.b5::after,.b6::after,.b7::after,.b8::after,.b9::after{content:"";position:absolute;z-index:6;left:50%;top:-5px;width:9px;height:9px;margin-left:-5px;transform:rotate(45deg);background:#e4cb9c;box-shadow:0 0 0 4px rgba(228,203,156,.18),0 0 14px rgba(228,203,156,.6);pointer-events:none}
-@container (max-width:700px){.hd .btn{padding:11px 13px;font-size:12px;letter-spacing:.1em;min-height:0}.lead br.dk{display:none}.hdw .hd{padding-bottom:12px}.hdw.solid .hd{padding-top:8px;padding-bottom:8px;min-height:0}.stats{padding-bottom:120px}.stats>div{top:calc(92px + var(--i)*16px)}.b2::before,.b3::before,.b4::before,.b5::before,.b6::before,.b7::before,.b9::before{left:0;right:0}}
+@container (max-width:700px){.b4 .ar-side p,.b4 .ar-note-m,.b4 .ar-kick,.b4 .ar-card .ar-tags,.b4 .ar-card .ds{display:none!important}.b4 .ar-card h3{margin-top:14px}.b4 .ar-side{display:none!important}.b4 .ar-top{margin-bottom:0}.b4 .ar-gal{padding-top:26px!important;padding-bottom:12px!important;margin-top:0!important}.b4 .ar-ph{height:clamp(150px,calc(100svh - 445px),250px)!important}.b4 .ar-ph img:not(.ar-wm){width:100%;height:100%;object-fit:cover}.b4 .ar-ig-m{margin-top:0!important}.hd .btn{padding:11px 13px;font-size:12px;letter-spacing:.1em;min-height:0}.lead br.dk{display:none}.hdw .hd{padding-bottom:12px}.hdw.solid .hd{padding-top:8px;padding-bottom:8px;min-height:0}.stats{padding-bottom:120px}.stats>div{top:calc(92px + var(--i)*16px)}.b2::before,.b3::before,.b4::before,.b5::before,.b6::before,.b7::before,.b9::before{left:0;right:0}}
 
 /* ===== unified type & buttons (29.11) ===== */
 /* H2: caps 58 / script 52; phone caps 42 / script 40 */
@@ -1393,9 +1396,18 @@ html,body{height:100%;background:#0f0b09;overflow:hidden}
       const bw = 822; G = { cx: bw - 20, cy: 400, R: 390, ang: [142, 166, 194, 218], tx: 0, tw: 0 };
       G.tx = G.cx - G.R + 78; G.tw = bw - G.tx - 34; G.ty = 230; G.th = 340;
     } else {
-      const w = W; G = { cx: w - 40, cy: 300, R: 300, ang: [148, 168, 192, 212] };
-      arc.style.height = '690px';
-      const nv = arc.querySelector('.anav'); nv.style.top = (G.cy + G.R + 26) + 'px';
+      const w = W, mR = Math.max(190, Math.min(300, (H - 84 - 112) / 2)); G = { cx: mR + 50, cy: mR, R: mR, ang: [148, 168, 192, 212] };
+      const AH = G.cy + G.R + 112;
+      const cm = sec.querySelector('.cta-m');
+      if (cm) { arc.appendChild(cm); Object.assign(cm.style, { position: 'absolute', left: '22px', right: '22px', width: 'auto', top: (G.cy + G.R + 46) + 'px', zIndex: 8 }); }
+      arc.style.height = AH + 'px';
+      const nv = arc.querySelector('.anav'); nv.style.top = (G.cy + G.R + 12) + 'px';
+      const mp = document.createElement('div'); mp.className = 'mpin';
+      arc.parentNode.insertBefore(mp, arc); mp.appendChild(arc);
+      const T = Math.min(84, H - AH), STEP = 300;
+      mp.style.height = (AH + 3 * STEP + 80) + 'px';
+      arc.style.position = 'sticky'; arc.style.top = T + 'px';
+      G.mob = { mp, T, AH };
       G.tx = G.cx - G.R + 46; G.tw = w - G.tx - 20; G.ty = 110; G.th = 380;
     }
     const rad = a => a * Math.PI / 180;
@@ -1432,6 +1444,15 @@ html,body{height:100%;background:#0f0b09;overflow:hidden}
     const pv = arc.querySelector('.prev'), nx = arc.querySelector('.next');
     pv.addEventListener('click', () => set(cur - 1 < 0 ? 3 : cur - 1));
     nx.addEventListener('click', () => set((cur + 1) % 4));
+    if (mob) {
+      let last = 0;
+      sc.addEventListener('scroll', () => {
+        const r = G.mob.mp.getBoundingClientRect(), sr = sc.getBoundingClientRect();
+        const p = Math.max(0, Math.min(0.999, (sr.top + G.mob.T - r.top) / (r.height - G.mob.AH - 80)));
+        const i = Math.floor(p * 4);
+        if (i !== last) { last = i; set(i); }
+      }, { passive: true });
+    }
     if (!mob) {
       let last = 0;
       sc.addEventListener('scroll', () => {
