@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers: сайт состоит только из статических файлов в корне репозитория
+  "name": "glarusnails-studio",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  }
+}
