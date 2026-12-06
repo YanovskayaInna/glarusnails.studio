@@ -485,7 +485,44 @@ html,body{height:100%;background:#0f0b09;overflow:hidden}
 .b3 .hy-arch .ph{clip-path:inset(100% 0 0 0);transition:clip-path 1.7s cubic-bezier(.65,0,.25,1) .2s}
 .b3 .hy-arch.on .ph{clip-path:inset(0)}
 
+
+.b3 .hy-arch .ph img{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease,transform 2.4s cubic-bezier(.2,.7,.2,1)}
+.b3 .hy-arch .ph img.act{opacity:1}
+.b3 .hy-dots{position:absolute;left:0;right:0;bottom:-58px;display:flex;justify-content:center;gap:8px}
+.b3 .hy-dots i{width:6px;height:6px;border-radius:50%;background:rgba(228,203,156,.3);transition:background .5s,width .5s}
+.b3 .hy-dots i.act{width:20px;border-radius:3px;background:var(--gold2)}
+.b3 .hy-arch figcaption{transition:opacity .4s}
+
+.b3 .hy-vid{position:relative;z-index:1;display:flex;align-items:center;gap:26px;margin:0 70px;padding:30px 0 64px;border-top:1px solid rgba(201,164,108,.28)}
+.b3 .hy-vbtn{position:relative;flex:none;width:118px;height:118px;padding:0;border:0;border-radius:50%;cursor:pointer;background:#1c1410;box-shadow:0 0 0 1px rgba(201,164,108,.8),0 0 0 7px rgba(201,164,108,.12),0 20px 40px -18px #000;transition:transform .4s,box-shadow .4s}
+.b3 .hy-vbtn img{position:absolute;inset:9px;width:calc(100% - 18px);height:calc(100% - 18px);border-radius:50%;object-fit:cover;filter:brightness(.78)}
+.b3 .hy-vbtn .pl{position:absolute;left:50%;top:50%;width:42px;height:42px;margin:-21px 0 0 -21px;border-radius:50%;background:rgba(246,238,227,.92);display:grid;place-items:center;transition:transform .4s}
+.b3 .hy-vbtn .pl::before{content:"";margin-left:4px;border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent #2a1d17}
+.b3 .hy-vbtn::after{content:"";position:absolute;inset:-7px;border-radius:50%;border:1px solid var(--gold2);opacity:.6;animation:hyPulse 2.6s ease-out infinite;pointer-events:none}
+@keyframes hyPulse{0%{transform:scale(.92);opacity:.7}100%{transform:scale(1.18);opacity:0}}
+.b3 .hy-vbtn:hover,.b3 .hy-vbtn:focus-visible{transform:translateY(-2px);box-shadow:0 0 0 1px var(--gold2),0 0 28px 4px rgba(228,203,156,.35);outline:none}
+.b3 .hy-vbtn:hover .pl{transform:scale(1.1)}
+.b3 .hy-vtx small{display:block;margin-bottom:8px;font:500 11.5px/1 Jost,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--pink)}
+.b3 .hy-vtx b{display:block;font:400 30px/1.12 "Cormorant Garamond",serif;color:#f4ebdf}
+.b3 .hy-vtx p{margin:8px 0 0;max-width:32em;font:300 15.5px/1.55 Jost,sans-serif;color:#cdbca6}
+
+.b3 .hy-modal{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(14,9,7,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.b3 .hy-modal.open{display:flex;animation:hyFade .35s ease}
+@keyframes hyFade{from{opacity:0}to{opacity:1}}
+.b3 .hy-mbox{position:relative;height:min(86vh,854px);aspect-ratio:480/854;max-width:100%}
+.b3 .hy-mbox video{width:100%;height:100%;object-fit:contain;border-radius:18px;background:#000;box-shadow:0 0 0 1px rgba(201,164,108,.5),0 30px 80px -20px #000}
+.b3 .hy-x{position:absolute;top:-14px;right:-14px;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold2);background:#241913;color:#f4ebdf;font:300 26px/1 Jost,sans-serif;cursor:pointer;display:grid;place-items:center}
+.b3 .hy-x:hover,.b3 .hy-x:focus-visible{background:#3a2a20;outline:none;box-shadow:0 0 18px 2px rgba(228,203,156,.4)}
+
 @container (max-width:700px){
+.b3 .hy-vid{margin:0 22px;gap:18px;padding:26px 0 56px}
+.b3 .hy-vbtn{width:96px;height:96px}
+.b3 .hy-vbtn img{inset:7px;width:calc(100% - 14px);height:calc(100% - 14px)}
+.b3 .hy-vtx b{font-size:24px}
+.b3 .hy-vtx p{font-size:14.5px}
+.b3 .hy-dots{bottom:-56px}
+.b3 .hy-mbox{height:auto;width:100%;max-height:82vh}
+.b3 .hy-x{top:-56px;right:0}
 .b3 .hy-glint{-webkit-mask-image:linear-gradient(180deg,#000 0,#000 420px,transparent 560px);mask-image:linear-gradient(180deg,#000 0,#000 420px,transparent 560px)}
 .b3 .hy-glint::before{inset:-30% -80%;animation-duration:10s}
 .b3 .hy-rev.on-card{display:none}
@@ -1229,7 +1266,7 @@ html,body{height:100%;background:#0f0b09;overflow:hidden}
         <h2 class="hy-ttl hy-rv" style="--d:.1s"><span class="a">Wie hygienisch</span><span class="b">ist eine Maniküre</span><span class="c">bei Tetiana?</span></h2>
         <p class="hy-lead hy-rv" style="--d:.2s">Jeder Termin folgt einem <b>festen Hygieneablauf in 4&nbsp;Schritten</b>. Gerade bei Maniküre und Pediküre ist Sauberkeit keine Nebensache.</p>
       </div>
-      <figure class="hy-arch hy-rv" style="--d:.15s"><div class="ph"><img src="tisch.webp" alt="Maniküre-Platz im Studio von Tetiana in Näfels" loading="lazy"></div><figcaption>Maniküre-Platz im Studio</figcaption></figure>
+      <figure class="hy-arch hy-rv" style="--d:.15s"><div class="ph"><img src="hy-0.webp" alt="Maniküre-Platz im Studio von Tetiana in Näfels" data-cap="Maniküre-Platz im Studio" class="act" loading="lazy"><img src="hy-4.webp" alt="Autoklav zur Sterilisation der Instrumente" data-cap="Autoklav im Studio" loading="lazy"><img src="hy-3.webp" alt="Sterilisierte Instrumente in versiegelten Beuteln" data-cap="Steril verpackte Instrumente" loading="lazy"><img src="hy-2.webp" alt="Steriles Instrumentenset und Einweghandschuhe" data-cap="Frisches Set für jeden Termin" loading="lazy"><img src="hy-1.webp" alt="Behandlungsstuhl im Studio von Tetiana" data-cap="Behandlungsstuhl im Studio" loading="lazy"></div><figcaption aria-live="polite">Maniküre-Platz im Studio</figcaption><span class="hy-dots" aria-hidden="true"><i class="act"></i><i></i><i></i><i></i><i></i></span></figure>
       <div class="hy-card hy-rv" style="--d:.25s">
         <a class="hy-rev on-card c" href="https://www.treatwell.ch/ort/glarus-nails-tetiana/" target="_blank" rel="noopener" aria-label="Sauberkeit 5.0 auf Treatwell"><svg class="txt" viewBox="0 0 156 156" aria-hidden="true"><defs><path id="cphc" d="M78 78 m-60 0 a60 60 0 1 1 120 0 a60 60 0 1 1 -120 0"/></defs><text><textPath href="#cphc" textLength="370" lengthAdjust="spacing">Sauberkeit ✦ Treatwell ✦ 64 Bewertungen ✦ </textPath></text></svg><span class="mid">5.0<small>★★★★★</small></span></a>
         <p class="hy-cap">In 4 Schritten</p>
@@ -1241,6 +1278,11 @@ html,body{height:100%;background:#0f0b09;overflow:hidden}
         <a class="hy-cta" href="https://buchung.treatwell.ch/ort/glarus-nails-tetiana/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Termin buchen <i>→</i></a>
       </div>
     </div>
+    <div class="hy-vid hy-rv">
+      <button type="button" class="hy-vbtn" data-src="hy-video.mp4" data-poster="hy-poster.webp" aria-label="Video ansehen: so werden die Instrumente vorbereitet"><img src="hy-poster.webp" alt="" loading="lazy"><span class="pl"></span></button>
+      <div class="hy-vtx"><small>Video · 1&nbsp;Min.</small><b>So bereite ich die Instrumente vor</b><p>Ein ehrlicher Einblick ins Studio, ohne Schnitt und ohne Filter.</p></div>
+    </div>
+    <div class="hy-modal" role="dialog" aria-modal="true" aria-label="Video: Hygiene im Studio"><div class="hy-mbox"><button type="button" class="hy-x" aria-label="Schliessen">×</button></div></div>
   </section>
 </div>
 <div class="b4">
@@ -1733,6 +1775,41 @@ html,body{height:100%;background:#0f0b09;overflow:hidden}
   setTimeout(go, 2500);
   let rsT; addEventListener('resize', () => { if (!started) return; clearTimeout(rsT); rsT = setTimeout(() => { const d = dims(); if ((d.W <= 700) !== lastMob || +vp.dataset.w !== d.W || (d.W > 700 && Math.abs(+vp.dataset.h - d.H) > 60)) { const o = vp.querySelector('.screen'), r = o && o.scrollHeight ? o.scrollTop / o.scrollHeight : 0; start(); const n = vp.querySelector('.screen'); if (n && r) n.scrollTop = r * n.scrollHeight; } else fit(vp); }, 250); });
 }
+</script>
+
+<script>
+/* hygiene: arch slideshow + sterilisation video (delegated, works for cloned templates) */
+(() => {
+  if (window.__hyInit) return; window.__hyInit = 1;
+  setInterval(() => {
+    document.querySelectorAll('.hy-arch').forEach(a => {
+      const s = [...a.querySelectorAll('.ph img')]; if (s.length < 2 || !a.classList.contains('on')) return;
+      const r = a.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;
+      const i = s.findIndex(x => x.classList.contains('act')), n = (i + 1) % s.length;
+      s.forEach((x, k) => x.classList.toggle('act', k === n));
+      a.querySelectorAll('.hy-dots i').forEach((d, k) => d.classList.toggle('act', k === n));
+      const c = a.querySelector('figcaption'); if (c) c.textContent = s[n].dataset.cap || '';
+    });
+  }, 4500);
+  const close = m => { const v = m.querySelector('video'); if (v) { v.pause(); v.remove(); } m.classList.remove('open'); if (m.__home) { m.__home.appendChild(m); m.__wrap.remove(); } };
+  document.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('.hy-vbtn');
+    if (b) {
+      const m = b.closest('.hy').querySelector('.hy-modal') || document.querySelector('.hy-portal .hy-modal'); if (!m) return;
+      const v = document.createElement('video');
+      v.src = b.dataset.src; v.poster = b.dataset.poster; v.muted = true; v.autoplay = true; v.controls = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.preload = 'auto';
+      // move to <body> so position:fixed is relative to the window, not a transformed parent
+      const w = document.createElement('div'); w.className = 'b3 hy-portal';
+      w.style.cssText = 'position:fixed;inset:0;z-index:1000;--gold2:#e4cb9c;--gold:#c9a46c';
+      m.__home = m.parentNode; m.__wrap = w; w.appendChild(m); document.body.appendChild(w);
+      m.querySelector('.hy-mbox').prepend(v); m.classList.add('open'); v.play().catch(() => {});
+      m.querySelector('.hy-x').focus({ preventScroll: true }); return;
+    }
+    const m = e.target.closest && e.target.closest('.hy-modal.open');
+    if (m && (e.target === m || e.target.closest('.hy-x'))) close(m);
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('.hy-modal.open').forEach(close); });
+})();
 </script>
 
 </body>
