@@ -1781,16 +1781,22 @@ html,body{height:100%;background:#0f0b09;overflow:hidden}
 /* hygiene: arch slideshow + sterilisation video (delegated, works for cloned templates) */
 (() => {
   if (window.__hyInit) return; window.__hyInit = 1;
+  // arch slideshow: first photo 4 s after the block opens, then 3 s each
   setInterval(() => {
+    const now = performance.now();
     document.querySelectorAll('.hy-arch').forEach(a => {
-      const s = [...a.querySelectorAll('.ph img')]; if (s.length < 2 || !a.classList.contains('on')) return;
-      const r = a.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;
+      const s = [...a.querySelectorAll('.ph img')]; if (s.length < 2) return;
+      const r = a.getBoundingClientRect(), vis = a.classList.contains('on') && r.bottom > 0 && r.top < innerHeight;
+      if (!vis) { if (a.__t) a.__left = Math.max(0, a.__d - (now - a.__t)); a.__t = 0; return; }
+      if (!a.__t) { a.__d = a.__d === undefined ? 4000 : (a.__left || 3000); a.__t = now; return; }
+      if (now - a.__t < a.__d) return;
       const i = s.findIndex(x => x.classList.contains('act')), n = (i + 1) % s.length;
       s.forEach((x, k) => x.classList.toggle('act', k === n));
       a.querySelectorAll('.hy-dots i').forEach((d, k) => d.classList.toggle('act', k === n));
       const c = a.querySelector('figcaption'); if (c) c.textContent = s[n].dataset.cap || '';
+      a.__t = now; a.__d = 3000;
     });
-  }, 2000);
+  }, 200);
   const close = m => { const v = m.querySelector('video'); if (v) { v.pause(); v.remove(); } m.classList.remove('open'); if (m.__home) { m.__home.appendChild(m); m.__wrap.remove(); } };
   document.addEventListener('click', e => {
     const b = e.target.closest && e.target.closest('.hy-vbtn');
