@@ -486,7 +486,7 @@ html,body{height:100%;background:#0f0b09;overflow:hidden}
 .b3 .hy-arch.on .ph{clip-path:inset(0)}
 
 
-.b3 .hy-arch .ph img{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease,transform 2.4s cubic-bezier(.2,.7,.2,1)}
+.b3 .hy-arch .ph img{position:absolute;inset:0;opacity:0;transition:opacity .8s ease,transform 2.4s cubic-bezier(.2,.7,.2,1)}
 .b3 .hy-arch .ph img.act{opacity:1}
 .b3 .hy-dots{position:absolute;left:0;right:0;bottom:-58px;display:flex;justify-content:center;gap:8px}
 .b3 .hy-dots i{width:6px;height:6px;border-radius:50%;background:rgba(228,203,156,.3);transition:background .5s,width .5s}
@@ -1790,7 +1790,7 @@ html,body{height:100%;background:#0f0b09;overflow:hidden}
       a.querySelectorAll('.hy-dots i').forEach((d, k) => d.classList.toggle('act', k === n));
       const c = a.querySelector('figcaption'); if (c) c.textContent = s[n].dataset.cap || '';
     });
-  }, 4500);
+  }, 2000);
   const close = m => { const v = m.querySelector('video'); if (v) { v.pause(); v.remove(); } m.classList.remove('open'); if (m.__home) { m.__home.appendChild(m); m.__wrap.remove(); } };
   document.addEventListener('click', e => {
     const b = e.target.closest && e.target.closest('.hy-vbtn');
