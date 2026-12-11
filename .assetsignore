@@ -7,3 +7,7 @@ README.md
 .gitignore
 node_modules
 .wrangler
+worker.js
+cms-mark.py
+ADMIN-README.md
+.dev.vars

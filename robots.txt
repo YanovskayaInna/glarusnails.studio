@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /admin
 Sitemap: https://glarusnails-studio.ternovaya-inna0.workers.dev/sitemap.xml

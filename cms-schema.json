@@ -1,0 +1,3994 @@
+{
+ "version": "bfa407070e",
+ "templates": [
+  {
+   "pre": "",
+   "post": "<small>★★★★★</small>"
+  },
+  {
+   "pre": "<svg class=\"ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3.5 12.6V4.5a1 1 0 0 1 1-1h8.1l8 8a1.4 1.4 0 0 1 0 2l-7.1 7.1a1.4 1.4 0 0 1-2 0z\"/><circle cx=\"8.2\" cy=\"8.2\" r=\"1.6\"/></svg>",
+   "post": ""
+  },
+  {
+   "pre": "",
+   "post": " <span aria-hidden=\"true\">→</span>"
+  },
+  {
+   "pre": "",
+   "post": " <i aria-hidden=\"true\">→</i>"
+  },
+  {
+   "letters": 1,
+   "post": "<i class=\"hy-caret\"></i>"
+  },
+  {
+   "pre": "",
+   "post": "."
+  },
+  {
+   "pre": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/></svg>",
+   "post": " <i>→</i>"
+  },
+  {
+   "pre": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.5\" cy=\"6.5\" r=\".8\" fill=\"currentColor\"/></svg> ",
+   "post": ""
+  },
+  {
+   "pre": "",
+   "post": "\n    "
+  },
+  {
+   "pre": "",
+   "post": " <i>→</i>"
+  },
+  {
+   "letters": 0,
+   "post": ""
+  },
+  {
+   "pre": "<small>CHF</small>",
+   "post": ""
+  },
+  {
+   "pre": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3.6l2.5 5.2 5.6.7-4.1 3.9 1 5.6L12 16.3 7 19l1-5.6-4.1-3.9 5.6-.7z\"/></svg>",
+   "post": " <i>→</i>"
+  },
+  {
+   "pre": "",
+   "post": "<svg viewBox=\"0 0 230 40\" aria-hidden=\"true\"><path d=\"M0 22 C 40 34, 90 34, 130 20 S 200 2, 228 14\"/></svg>"
+  },
+  {
+   "pre": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4z\"/><path d=\"M8 17h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7\"/></svg>",
+   "post": ""
+  }
+ ],
+ "sections": [
+  {
+   "id": "hero",
+   "title": "1. Первый экран и меню",
+   "fields": [
+    {
+     "k": "her-5212ad9d",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Ihr Besuch",
+     "label": "Пункт меню",
+     "hint": "",
+     "n": 2,
+     "grp": 131781
+    },
+    {
+     "k": "her-156feca5",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Hygiene",
+     "label": "Пункт меню",
+     "hint": "",
+     "n": 2,
+     "grp": 131781
+    },
+    {
+     "k": "her-ddd9a481",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Arbeiten",
+     "label": "Пункт меню",
+     "hint": "",
+     "n": 2,
+     "grp": 131781
+    },
+    {
+     "k": "her-2f93ab08",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Preise",
+     "label": "Пункт меню",
+     "hint": "",
+     "n": 2,
+     "grp": 131781
+    },
+    {
+     "k": "her-84cf065d",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Bewertungen",
+     "label": "Пункт меню",
+     "hint": "",
+     "n": 2,
+     "grp": 131781
+    },
+    {
+     "k": "her-022b50b5",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Über mich",
+     "label": "Пункт меню",
+     "hint": "",
+     "n": 2,
+     "grp": 131781
+    },
+    {
+     "k": "her-2b4777e2",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Kontakt",
+     "label": "Пункт меню",
+     "hint": "",
+     "n": 2,
+     "grp": 131781
+    },
+    {
+     "k": "her-7ca1f041",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Preise ansehen",
+     "label": "Текст",
+     "hint": "Preise ansehen Termin buchen",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "her-585e5a87",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Termin buchen",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 2,
+     "grp": 0
+    },
+    {
+     "k": "her-5e12ba97",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Näfels",
+     "label": "Текст",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "her-0782ee89",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Hallo!",
+     "label": "Заголовок",
+     "hint": "Hallo! Ich bin Tetiana Expertin für Maniküre & Pediküre in Näfels",
+     "n": 1,
+     "grp": 231204
+    },
+    {
+     "k": "her-49ffadf8",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Ich bin Tetiana",
+     "label": "Заголовок",
+     "hint": "Hallo! Ich bin Tetiana Expertin für Maniküre & Pediküre in Näfels",
+     "n": 1,
+     "grp": 231204
+    },
+    {
+     "k": "her-e28984f5",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Expertin für Maniküre & Pediküre in Näfels",
+     "label": "Заголовок",
+     "hint": "Hallo! Ich bin Tetiana Expertin für Maniküre & Pediküre in Näfels",
+     "n": 1,
+     "grp": 231204
+    },
+    {
+     "k": "her-4eccf49b",
+     "sec": "hero",
+     "kind": "rich",
+     "v": "Jahre<br>Erfahrung",
+     "label": "Текст",
+     "hint": "15+ Jahre Erfahrung",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "img:cover3.webp",
+     "sec": "hero",
+     "kind": "img",
+     "v": "cover3.webp",
+     "label": "Фото",
+     "hint": "Tetiana Buriatova in ihrem Studio in Näfels",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "img:cover3-m.webp",
+     "sec": "hero",
+     "kind": "img",
+     "v": "cover3-m.webp",
+     "label": "Фото",
+     "hint": "Tetiana Buriatova in ihrem Studio in Näfels",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "her-c23529f5",
+     "sec": "hero",
+     "kind": "text",
+     "v": "5.0",
+     "label": "Текст",
+     "hint": "15+ Jahre Erfahrung 5.0 ★★★★★",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "her-9819fb92",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Ihr Termin gehört ganz Ihnen: ein privates Studio ohne Salontrubel, Instrumente aus dem Autoklav und über 15 Jahre Erfahrung.",
+     "label": "Текст",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "her-a6a3a01c",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Preise ansehen",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "her-e5ae56c0",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Seit 2012 arbeite ich mit Leidenschaft in der Nagelpflege",
+     "label": "Текст",
+     "hint": "2012 Seit 2012 arbeite ich mit Leidenschaft in der Nagelpflege",
+     "n": 1,
+     "grp": 233046
+    },
+    {
+     "k": "her-b470bb22",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Kundinnen und Kunden habe ich in diesen Jahren betreut",
+     "label": "Текст",
+     "hint": "2000+ Kundinnen und Kunden habe ich in diesen Jahren betreut",
+     "n": 1,
+     "grp": 233046
+    },
+    {
+     "k": "her-3b725fb8",
+     "sec": "hero",
+     "kind": "rich",
+     "v": "Profis<br>im Team",
+     "label": "Текст",
+     "hint": "5 Profis im Team Eigenes Studio in der Ukraine mit 5 Nageldesignerinnen",
+     "n": 1,
+     "grp": 233046
+    },
+    {
+     "k": "her-80c1eab8",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Eigenes Studio in der Ukraine mit 5 Nageldesignerinnen",
+     "label": "Текст",
+     "hint": "5 Profis im Team Eigenes Studio in der Ukraine mit 5 Nageldesignerinnen",
+     "n": 1,
+     "grp": 233046
+    },
+    {
+     "k": "her-c9752343",
+     "sec": "hero",
+     "kind": "text",
+     "v": "@glarus.nails.tatiana",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 1,
+     "grp": 233630
+    },
+    {
+     "k": "her-c0208128",
+     "sec": "hero",
+     "kind": "text",
+     "v": "Beauty in every detail",
+     "label": "Текст",
+     "hint": "Termin buchen → Bahnhofstrasse 18, 8752 Näfels WhatsApp +41 79 867 01 57 Instagram @glarus.nails.tatiana Beauty in every detail",
+     "n": 1,
+     "grp": 233630
+    }
+   ]
+  },
+  {
+   "id": "vorteile",
+   "title": "2. «Was Sie mitnehmen»",
+   "fields": [
+    {
+     "k": "vor-7b56b4e9",
+     "sec": "vorteile",
+     "kind": "text",
+     "v": "Ihr Besuch bei Tetiana",
+     "label": "Надзаголовок",
+     "hint": "Ihr Besuch bei Tetiana Was Sie nach dem Termin mitnehmen Gepflegte Hände für Wochen, gesunde Naturnägel und das gute Gefühl, gut beraten zu ",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "vor-923231b2",
+     "sec": "vorteile",
+     "kind": "text",
+     "v": "Was Sie",
+     "label": "Заголовок",
+     "hint": "Was Sie nach dem Termin mitnehmen",
+     "n": 1,
+     "grp": 248043
+    },
+    {
+     "k": "vor-9dfe1647",
+     "sec": "vorteile",
+     "kind": "text",
+     "v": "nach dem Termin",
+     "label": "Заголовок",
+     "hint": "Was Sie nach dem Termin mitnehmen",
+     "n": 1,
+     "grp": 248043
+    },
+    {
+     "k": "vor-71941364",
+     "sec": "vorteile",
+     "kind": "text",
+     "v": "mitnehmen",
+     "label": "Заголовок",
+     "hint": "Was Sie nach dem Termin mitnehmen",
+     "n": 1,
+     "grp": 248043
+    },
+    {
+     "k": "vor-7b5ef149",
+     "sec": "vorteile",
+     "kind": "text",
+     "v": "Gepflegte Hände für Wochen, gesunde Naturnägel und das gute Gefühl, gut beraten zu sein. Darauf können Sie sich bei jedem Termin verlassen.",
+     "label": "Текст",
+     "hint": "Ihr Besuch bei Tetiana Was Sie nach dem Termin mitnehmen Gepflegte Hände für Wochen, gesunde Naturnägel und das gute Gefühl, gut beraten zu ",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "vor-e81b88df",
+     "sec": "vorteile",
+     "kind": "text",
+     "v": "Freie Termine ansehen",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 2,
+     "grp": 0
+    },
+    {
+     "k": "vor-247c8546",
+     "sec": "vorteile",
+     "kind": "rich",
+     "v": "Hält bis zu<br>4 Wochen",
+     "label": "Текст",
+     "hint": "01 Hält bis zu 4 Wochen",
+     "n": 1,
+     "grp": 248938
+    },
+    {
+     "k": "vor-dc6c4959",
+     "sec": "vorteile",
+     "kind": "rich",
+     "v": "Schonend für<br>Ihre Naturnägel",
+     "label": "Текст",
+     "hint": "02 Schonend für Ihre Naturnägel",
+     "n": 1,
+     "grp": 249047
+    },
+    {
+     "k": "vor-2e8fe4df",
+     "sec": "vorteile",
+     "kind": "rich",
+     "v": "Ehrliche<br>Beratung",
+     "label": "Текст",
+     "hint": "03 Ehrliche Beratung",
+     "n": 1,
+     "grp": 249164
+    },
+    {
+     "k": "vor-7ccdc135",
+     "sec": "vorteile",
+     "kind": "rich",
+     "v": "Entspannt<br>ankommen",
+     "label": "Текст",
+     "hint": "04 Entspannt ankommen",
+     "n": 1,
+     "grp": 249270
+    },
+    {
+     "k": "vor-179f4b4d",
+     "sec": "vorteile",
+     "kind": "text",
+     "v": "Hält bis zu 4 Wochen",
+     "label": "Подзаголовок",
+     "hint": "01 / 04 Hält bis zu 4 Wochen Gel-Lack ohne Absplittern, damit Ihre Hände im Alltag gepflegt aussehen.",
+     "n": 1,
+     "grp": 251571
+    },
+    {
+     "k": "vor-80b6dba1",
+     "sec": "vorteile",
+     "kind": "text",
+     "v": "Gel-Lack ohne Absplittern, damit Ihre Hände im Alltag gepflegt aussehen.",
+     "label": "Текст",
+     "hint": "01 / 04 Hält bis zu 4 Wochen Gel-Lack ohne Absplittern, damit Ihre Hände im Alltag gepflegt aussehen.",
+     "n": 1,
+     "grp": 251571
+    },
+    {
+     "k": "vor-3c5ceb06",
+     "sec": "vorteile",
+     "kind": "text",
+     "v": "Schonend für Ihre Naturnägel",
+     "label": "Подзаголовок",
+     "hint": "02 / 04 Schonend für Ihre Naturnägel Sorgfältige Vorbereitung und sanftes Ablösen, damit Ihre Nägel gesund bleiben.",
+     "n": 1,
+     "grp": 251810
+    },
+    {
+     "k": "vor-a6a3c69a",
+     "sec": "vorteile",
+     "kind": "text",
+     "v": "Sorgfältige Vorbereitung und sanftes Ablösen, damit Ihre Nägel gesund bleiben.",
+     "label": "Текст",
+     "hint": "02 / 04 Schonend für Ihre Naturnägel Sorgfältige Vorbereitung und sanftes Ablösen, damit Ihre Nägel gesund bleiben.",
+     "n": 1,
+     "grp": 251810
+    },
+    {
+     "k": "vor-5f0aefca",
+     "sec": "vorteile",
+     "kind": "text",
+     "v": "Ehrliche Beratung",
+     "label": "Подзаголовок",
+     "hint": "03 / 04 Ehrliche Beratung Sie erfahren, welche Form, Länge und Farbe zu Ihren Händen passt und was Ihren Nägeln guttut.",
+     "n": 1,
+     "grp": 252053
+    },
+    {
+     "k": "vor-5c379393",
+     "sec": "vorteile",
+     "kind": "text",
+     "v": "Sie erfahren, welche Form, Länge und Farbe zu Ihren Händen passt und was Ihren Nägeln guttut.",
+     "label": "Текст",
+     "hint": "03 / 04 Ehrliche Beratung Sie erfahren, welche Form, Länge und Farbe zu Ihren Händen passt und was Ihren Nägeln guttut.",
+     "n": 1,
+     "grp": 252053
+    },
+    {
+     "k": "vor-41f0d713",
+     "sec": "vorteile",
+     "kind": "text",
+     "v": "Entspannt ankommen",
+     "label": "Подзаголовок",
+     "hint": "04 / 04 Entspannt ankommen Parkplatz direkt vor Ort und Lift im Haus. Zeit nur für Sie, ohne Eile.",
+     "n": 1,
+     "grp": 252300
+    },
+    {
+     "k": "vor-a5f9f0bc",
+     "sec": "vorteile",
+     "kind": "text",
+     "v": "Parkplatz direkt vor Ort und Lift im Haus. Zeit nur für Sie, ohne Eile.",
+     "label": "Текст",
+     "hint": "04 / 04 Entspannt ankommen Parkplatz direkt vor Ort und Lift im Haus. Zeit nur für Sie, ohne Eile.",
+     "n": 1,
+     "grp": 252300
+    }
+   ]
+  },
+  {
+   "id": "hygiene",
+   "title": "3. Гигиена",
+   "fields": [
+    {
+     "k": "hyg-85718f03",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "Hygiene",
+     "label": "Надзаголовок",
+     "hint": "Hygiene Wie hygienisch ist eine Maniküre bei Tetiana? Jeder Termin folgt einem festen Hygieneablauf in 4 Schritten . Gerade bei Maniküre und",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "hyg-eea92b13",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "Wie hygienisch",
+     "label": "Заголовок",
+     "hint": "Wie hygienisch ist eine Maniküre bei Tetiana?",
+     "n": 1,
+     "grp": 253218
+    },
+    {
+     "k": "hyg-829de7b7",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "ist eine Maniküre",
+     "label": "Заголовок",
+     "hint": "Wie hygienisch ist eine Maniküre bei Tetiana?",
+     "n": 1,
+     "grp": 253218
+    },
+    {
+     "k": "hyg-44fc915d",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "bei Tetiana?",
+     "label": "Заголовок",
+     "hint": "Wie hygienisch ist eine Maniküre bei Tetiana?",
+     "n": 1,
+     "grp": 253218
+    },
+    {
+     "k": "hyg-54d64d51",
+     "sec": "hygiene",
+     "kind": "rich",
+     "v": "Jeder Termin folgt einem <b>festen Hygieneablauf in 4&nbsp;Schritten</b>. Gerade bei Maniküre und Pediküre ist Sauberkeit keine Nebensache.",
+     "label": "Текст",
+     "hint": "Hygiene Wie hygienisch ist eine Maniküre bei Tetiana? Jeder Termin folgt einem festen Hygieneablauf in 4 Schritten . Gerade bei Maniküre und",
+     "n": 1,
+     "grp": 0,
+     "tag": "b"
+    },
+    {
+     "k": "img:hy-0.webp",
+     "sec": "hygiene",
+     "kind": "img",
+     "v": "hy-0.webp",
+     "label": "Фото",
+     "hint": "Maniküre-Platz im Studio von Tetiana in Näfels",
+     "n": 1,
+     "grp": 253589,
+     "cap": "Maniküre-Platz im Studio"
+    },
+    {
+     "k": "img:hy-4.webp",
+     "sec": "hygiene",
+     "kind": "img",
+     "v": "hy-4.webp",
+     "label": "Фото",
+     "hint": "Autoklav zur Sterilisation der Instrumente",
+     "n": 1,
+     "grp": 253589,
+     "cap": "Autoklav im Studio"
+    },
+    {
+     "k": "img:hy-3.webp",
+     "sec": "hygiene",
+     "kind": "img",
+     "v": "hy-3.webp",
+     "label": "Фото",
+     "hint": "Sterilisierte Instrumente in versiegelten Beuteln",
+     "n": 1,
+     "grp": 253589,
+     "cap": "Steril verpackte Instrumente"
+    },
+    {
+     "k": "img:hy-2.webp",
+     "sec": "hygiene",
+     "kind": "img",
+     "v": "hy-2.webp",
+     "label": "Фото",
+     "hint": "Steriles Instrumentenset und Einweghandschuhe",
+     "n": 1,
+     "grp": 253589,
+     "cap": "Frisches Set für jeden Termin"
+    },
+    {
+     "k": "hyg-0504409d",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "5.0",
+     "label": "Текст",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "hyg-508b2c49",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "In 4 Schritten",
+     "label": "Текст",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "hyg-72149d92",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "Sterilisation im Autoklav",
+     "label": "Подзаголовок",
+     "hint": "Sterilisation im Autoklav Metallinstrumente werden gereinigt, desinfiziert und im Autoklav bei hoher Temperatur sterilisiert.",
+     "n": 1,
+     "grp": 254962
+    },
+    {
+     "k": "hyg-6dc5bb62",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "Metallinstrumente werden gereinigt, desinfiziert und im Autoklav bei hoher Temperatur sterilisiert.",
+     "label": "Текст",
+     "hint": "Sterilisation im Autoklav Metallinstrumente werden gereinigt, desinfiziert und im Autoklav bei hoher Temperatur sterilisiert.",
+     "n": 1,
+     "grp": 254962
+    },
+    {
+     "k": "hyg-b0b40401",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "Vor Ihren Augen geöffnet",
+     "label": "Подзаголовок",
+     "hint": "Vor Ihren Augen geöffnet Die sterilen Instrumente werden erst vor Ihren Augen aus der verschlossenen Verpackung genommen.",
+     "n": 1,
+     "grp": 255186
+    },
+    {
+     "k": "hyg-21866cdf",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "Die sterilen Instrumente werden erst vor Ihren Augen aus der verschlossenen Verpackung genommen.",
+     "label": "Текст",
+     "hint": "Vor Ihren Augen geöffnet Die sterilen Instrumente werden erst vor Ihren Augen aus der verschlossenen Verpackung genommen.",
+     "n": 1,
+     "grp": 255186
+    },
+    {
+     "k": "hyg-a405be48",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "Einwegmaterial nur für Sie",
+     "label": "Подзаголовок",
+     "hint": "Einwegmaterial nur für Sie Feilen, Buffer und Handtücher sind Einwegmaterial – nur für Sie.",
+     "n": 1,
+     "grp": 255406
+    },
+    {
+     "k": "hyg-9d3a4c87",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "Feilen, Buffer und Handtücher sind Einwegmaterial – nur für Sie.",
+     "label": "Текст",
+     "hint": "Einwegmaterial nur für Sie Feilen, Buffer und Handtücher sind Einwegmaterial – nur für Sie.",
+     "n": 1,
+     "grp": 255406
+    },
+    {
+     "k": "hyg-9f079dae",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "Desinfektion nach jedem Termin",
+     "label": "Подзаголовок",
+     "hint": "Desinfektion nach jedem Termin Arbeitsflächen und Stuhl werden nach jedem Termin desinfiziert.",
+     "n": 1,
+     "grp": 255596
+    },
+    {
+     "k": "hyg-1e2b9cb0",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "Arbeitsflächen und Stuhl werden nach jedem Termin desinfiziert.",
+     "label": "Текст",
+     "hint": "Desinfektion nach jedem Termin Arbeitsflächen und Stuhl werden nach jedem Termin desinfiziert.",
+     "n": 1,
+     "grp": 255596
+    },
+    {
+     "k": "hyg-65dfba55",
+     "sec": "hygiene",
+     "kind": "letters",
+     "v": "Fragen Sie gern nach –\nSie dürfen alles sehen.",
+     "label": "Фраза (появляется по буквам)",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "hyg-1d1a8a8a",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "5.0",
+     "label": "Текст",
+     "hint": "5.0 ★★★★★ Kundinnen und Kunden bewerten die Sauberkeit auf Treatwell mit 5.0 von 5 .",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "hyg-7d76dc19",
+     "sec": "hygiene",
+     "kind": "rich",
+     "v": "Kundinnen und Kunden bewerten die Sauberkeit auf Treatwell mit <b>5.0 von 5</b>",
+     "label": "Текст",
+     "hint": "5.0 ★★★★★ Kundinnen und Kunden bewerten die Sauberkeit auf Treatwell mit 5.0 von 5 .",
+     "n": 1,
+     "grp": 0,
+     "tag": "b"
+    },
+    {
+     "k": "hyg-93223784",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "Termin buchen",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "img:hy-poster.webp",
+     "sec": "hygiene",
+     "kind": "img",
+     "v": "hy-poster.webp",
+     "label": "Фото",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "hyg-cfd2cded",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "Video · 50 Sek.",
+     "label": "Подпись",
+     "hint": "Video · 50 Sek. So bereite ich die Instrumente vor Ein ehrlicher Einblick ins Studio, ohne Schnitt und ohne Filter.",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "hyg-43b39a1a",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "So bereite ich die Instrumente vor",
+     "label": "Текст",
+     "hint": "Video · 50 Sek. So bereite ich die Instrumente vor Ein ehrlicher Einblick ins Studio, ohne Schnitt und ohne Filter.",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "hyg-8888ecf0",
+     "sec": "hygiene",
+     "kind": "text",
+     "v": "Ein ehrlicher Einblick ins Studio, ohne Schnitt und ohne Filter.",
+     "label": "Текст",
+     "hint": "Video · 50 Sek. So bereite ich die Instrumente vor Ein ehrlicher Einblick ins Studio, ohne Schnitt und ohne Filter.",
+     "n": 1,
+     "grp": 0
+    }
+   ]
+  },
+  {
+   "id": "arbeiten",
+   "title": "4. Работы (портфолио)",
+   "fields": [
+    {
+     "k": "arb-31d5325c",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Arbeiten",
+     "label": "Надзаголовок",
+     "hint": "Arbeiten Nägel nach dem Termin bei Tetiana",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "arb-2720d427",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "dem Termin",
+     "label": "Заголовок",
+     "hint": "Nägel nach dem Termin",
+     "n": 1,
+     "grp": 259145
+    },
+    {
+     "k": "arb-4b0c9164",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "bei Tetiana",
+     "label": "Заголовок",
+     "hint": "Nägel nach dem Termin bei Tetiana",
+     "n": 1,
+     "grp": 259145
+    },
+    {
+     "k": "arb-9eafc79d",
+     "sec": "arbeiten",
+     "kind": "rich",
+     "v": "<b>Echte Fotos aus dem Studio in Näfels, ohne Filter.</b> Von French über Gellack bis Gel-Verlängerung.",
+     "label": "Текст",
+     "hint": "Echte Fotos aus dem Studio in Näfels, ohne Filter. Von French über Gellack bis Gel-Verlängerung. Mehr auf Instagram ← → Ihr Wunschlook ist d",
+     "n": 1,
+     "grp": 0,
+     "tag": "b"
+    },
+    {
+     "k": "arb-075362a1",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Mehr auf Instagram",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 2,
+     "grp": 0
+    },
+    {
+     "k": "arb-23c18300",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Ihr Wunschlook ist dabei? Auf Treatwell sehen Sie alle freien Termine.",
+     "label": "Текст",
+     "hint": "Echte Fotos aus dem Studio in Näfels, ohne Filter. Von French über Gellack bis Gel-Verlängerung. Mehr auf Instagram ← → Ihr Wunschlook ist d",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "img:pf-02.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-02.webp",
+     "label": "Фото",
+     "hint": "Gellack Maniküre mit Nageldesign – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 260293
+    },
+    {
+     "k": "arb-ecac294c",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Design",
+     "n": 1,
+     "grp": 260293
+    },
+    {
+     "k": "arb-acd37d52",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Design",
+     "n": 1,
+     "grp": 260293
+    },
+    {
+     "k": "arb-2fd6c4ad",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Design",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Design",
+     "n": 1,
+     "grp": 260293
+    },
+    {
+     "k": "arb-c5bf9408",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Rot mit Design",
+     "label": "Подзаголовок",
+     "hint": "Maniküre Gellack Design Rot mit Design Kräftiges Rot mit feinen Akzenten, sauber bis zur Nagelhaut lackiert. Buchen →",
+     "n": 1,
+     "grp": 260293
+    },
+    {
+     "k": "arb-028b5b71",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Kräftiges Rot mit feinen Akzenten, sauber bis zur Nagelhaut lackiert.",
+     "label": "Текст",
+     "hint": "Maniküre Gellack Design Rot mit Design Kräftiges Rot mit feinen Akzenten, sauber bis zur Nagelhaut lackiert. Buchen →",
+     "n": 1,
+     "grp": 260293
+    },
+    {
+     "k": "arb-71dd5aea",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Buchen",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 19,
+     "grp": 260293
+    },
+    {
+     "k": "img:pf-13.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-13.webp",
+     "label": "Фото",
+     "hint": "Gellack Maniküre Bordeaux – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 261083
+    },
+    {
+     "k": "arb-041b6fc2",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Einfarbig",
+     "n": 1,
+     "grp": 261083
+    },
+    {
+     "k": "arb-2a2b2c49",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Einfarbig",
+     "n": 1,
+     "grp": 261083
+    },
+    {
+     "k": "arb-838307a6",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Einfarbig",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Einfarbig",
+     "n": 1,
+     "grp": 261083
+    },
+    {
+     "k": "arb-b7ab96e8",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Bordeaux Klassik",
+     "label": "Подзаголовок",
+     "hint": "Maniküre Gellack Einfarbig Bordeaux Klassik Tiefes Bordeaux auf kurzen, ovalen Nägeln, elegant zu jedem Outfit. Buchen →",
+     "n": 1,
+     "grp": 261083
+    },
+    {
+     "k": "arb-1159a0f4",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Tiefes Bordeaux auf kurzen, ovalen Nägeln, elegant zu jedem Outfit.",
+     "label": "Текст",
+     "hint": "Maniküre Gellack Einfarbig Bordeaux Klassik Tiefes Bordeaux auf kurzen, ovalen Nägeln, elegant zu jedem Outfit. Buchen →",
+     "n": 1,
+     "grp": 261083
+    },
+    {
+     "k": "img:pf-06.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-06.webp",
+     "label": "Фото",
+     "hint": "Gellack Maniküre mit Glitzer – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 261866
+    },
+    {
+     "k": "arb-1cf816ba",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Glitzer",
+     "n": 1,
+     "grp": 261866
+    },
+    {
+     "k": "arb-ee9e21a6",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Glitzer",
+     "n": 1,
+     "grp": 261866
+    },
+    {
+     "k": "arb-1b4f616a",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Glitzer",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Glitzer",
+     "n": 1,
+     "grp": 261866
+    },
+    {
+     "k": "arb-53553313",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Rosé Glitzer",
+     "label": "Подзаголовок",
+     "hint": "Maniküre Gellack Glitzer Rosé Glitzer Zarter Rosé-Glitzer für jeden Tag und für besondere Anlässe. Buchen →",
+     "n": 1,
+     "grp": 261866
+    },
+    {
+     "k": "arb-b0f33c0e",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Zarter Rosé-Glitzer für jeden Tag und für besondere Anlässe.",
+     "label": "Текст",
+     "hint": "Maniküre Gellack Glitzer Rosé Glitzer Zarter Rosé-Glitzer für jeden Tag und für besondere Anlässe. Buchen →",
+     "n": 1,
+     "grp": 261866
+    },
+    {
+     "k": "img:pf-14.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-14.webp",
+     "label": "Фото",
+     "hint": "Gellack Maniküre Ombré – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 262639
+    },
+    {
+     "k": "arb-c52211bc",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Ombré",
+     "n": 1,
+     "grp": 262639
+    },
+    {
+     "k": "arb-0808dde9",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Ombré",
+     "n": 1,
+     "grp": 262639
+    },
+    {
+     "k": "arb-cdeac974",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Ombré",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Ombré",
+     "n": 1,
+     "grp": 262639
+    },
+    {
+     "k": "arb-0b541fdf",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Milky Ombré",
+     "label": "Подзаголовок",
+     "hint": "Maniküre Gellack Ombré Milky Ombré Sanfter Übergang von Rosé zu Milchweiss, natürlich und gepflegt. Buchen →",
+     "n": 1,
+     "grp": 262639
+    },
+    {
+     "k": "arb-9708e171",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Sanfter Übergang von Rosé zu Milchweiss, natürlich und gepflegt.",
+     "label": "Текст",
+     "hint": "Maniküre Gellack Ombré Milky Ombré Sanfter Übergang von Rosé zu Milchweiss, natürlich und gepflegt. Buchen →",
+     "n": 1,
+     "grp": 262639
+    },
+    {
+     "k": "img:pf-01.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-01.webp",
+     "label": "Фото",
+     "hint": "Pediküre mit Gellack & Pflege – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 263404
+    },
+    {
+     "k": "arb-23f22233",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Pediküre",
+     "label": "Ярлычок",
+     "hint": "Pediküre Gellack Pflege",
+     "n": 1,
+     "grp": 263404
+    },
+    {
+     "k": "arb-050a3e02",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Pediküre Gellack Pflege",
+     "n": 1,
+     "grp": 263404
+    },
+    {
+     "k": "arb-7ce7d848",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Pflege",
+     "label": "Ярлычок",
+     "hint": "Pediküre Gellack Pflege",
+     "n": 1,
+     "grp": 263404
+    },
+    {
+     "k": "arb-9f0116a9",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Pediküre Rosé",
+     "label": "Подзаголовок",
+     "hint": "Pediküre Gellack Pflege Pediküre Rosé Gepflegte Füsse in zartem Rosa mit kleinen Akzenten. Buchen →",
+     "n": 1,
+     "grp": 263404
+    },
+    {
+     "k": "arb-9b16ff9a",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gepflegte Füsse in zartem Rosa mit kleinen Akzenten.",
+     "label": "Текст",
+     "hint": "Pediküre Gellack Pflege Pediküre Rosé Gepflegte Füsse in zartem Rosa mit kleinen Akzenten. Buchen →",
+     "n": 1,
+     "grp": 263404
+    },
+    {
+     "k": "img:pf-15.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-15.webp",
+     "label": "Фото",
+     "hint": "Gellack Maniküre Nude mit Glitzer-Akzent – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 264173
+    },
+    {
+     "k": "arb-17a561d0",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Glitzer",
+     "n": 1,
+     "grp": 264173
+    },
+    {
+     "k": "arb-fa13b8ca",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Glitzer",
+     "n": 1,
+     "grp": 264173
+    },
+    {
+     "k": "arb-36c1fdf3",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Glitzer",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Glitzer",
+     "n": 1,
+     "grp": 264173
+    },
+    {
+     "k": "arb-1427be78",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Nude mit Glitzer",
+     "label": "Подзаголовок",
+     "hint": "Maniküre Gellack Glitzer Nude mit Glitzer Warmes Nude mit einem funkelnden Akzentnagel. Buchen →",
+     "n": 1,
+     "grp": 264173
+    },
+    {
+     "k": "arb-c5d17cf1",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Warmes Nude mit einem funkelnden Akzentnagel.",
+     "label": "Текст",
+     "hint": "Maniküre Gellack Glitzer Nude mit Glitzer Warmes Nude mit einem funkelnden Akzentnagel. Buchen →",
+     "n": 1,
+     "grp": 264173
+    },
+    {
+     "k": "img:pf-08.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-08.webp",
+     "label": "Фото",
+     "hint": "Gel Verlängerung mit Nageldesign – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 264961
+    },
+    {
+     "k": "arb-c29f551d",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Verlängerung",
+     "label": "Ярлычок",
+     "hint": "Verlängerung Gel Design",
+     "n": 1,
+     "grp": 264961
+    },
+    {
+     "k": "arb-34392285",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gel",
+     "label": "Ярлычок",
+     "hint": "Verlängerung Gel Design",
+     "n": 1,
+     "grp": 264961
+    },
+    {
+     "k": "arb-60e6810c",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Design",
+     "label": "Ярлычок",
+     "hint": "Verlängerung Gel Design",
+     "n": 1,
+     "grp": 264961
+    },
+    {
+     "k": "arb-40bcf26e",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gel Verlängerung",
+     "label": "Подзаголовок",
+     "hint": "Verlängerung Gel Design Gel Verlängerung Verlängerte Nägel in natürlicher Form mit dezentem Design. Buchen →",
+     "n": 1,
+     "grp": 264961
+    },
+    {
+     "k": "arb-7ffb9f5c",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Verlängerte Nägel in natürlicher Form mit dezentem Design.",
+     "label": "Текст",
+     "hint": "Verlängerung Gel Design Gel Verlängerung Verlängerte Nägel in natürlicher Form mit dezentem Design. Buchen →",
+     "n": 1,
+     "grp": 264961
+    },
+    {
+     "k": "img:pf-17.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-17.webp",
+     "label": "Фото",
+     "hint": "Gellack Maniküre in Herbsttönen mit Cat Eye – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 265742
+    },
+    {
+     "k": "arb-0372e7b3",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Cat Eye",
+     "n": 1,
+     "grp": 265742
+    },
+    {
+     "k": "arb-5e04a3e9",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Cat Eye",
+     "n": 1,
+     "grp": 265742
+    },
+    {
+     "k": "arb-b7efa710",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Cat Eye",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Cat Eye",
+     "n": 1,
+     "grp": 265742
+    },
+    {
+     "k": "arb-e258ad26",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Herbsttöne",
+     "label": "Подзаголовок",
+     "hint": "Maniküre Gellack Cat Eye Herbsttöne Bordeaux und Karamell mit schimmerndem Cat-Eye-Effekt. Buchen →",
+     "n": 1,
+     "grp": 265742
+    },
+    {
+     "k": "arb-36ea1146",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Bordeaux und Karamell mit schimmerndem Cat-Eye-Effekt.",
+     "label": "Текст",
+     "hint": "Maniküre Gellack Cat Eye Herbsttöne Bordeaux und Karamell mit schimmerndem Cat-Eye-Effekt. Buchen →",
+     "n": 1,
+     "grp": 265742
+    },
+    {
+     "k": "img:pf-19.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-19.webp",
+     "label": "Фото",
+     "hint": "Gellack Maniküre natürliches Rosé – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 266540
+    },
+    {
+     "k": "arb-59d089f7",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Natur",
+     "n": 1,
+     "grp": 266540
+    },
+    {
+     "k": "arb-705e4b82",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Natur",
+     "n": 1,
+     "grp": 266540
+    },
+    {
+     "k": "arb-61732e8d",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Natur",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Natur",
+     "n": 1,
+     "grp": 266540
+    },
+    {
+     "k": "arb-74ce38e7",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Natürliches Rosé",
+     "label": "Подзаголовок",
+     "hint": "Maniküre Gellack Natur Natürliches Rosé Zartes Rosé für einen natürlichen, gepflegten Look. Buchen →",
+     "n": 1,
+     "grp": 266540
+    },
+    {
+     "k": "arb-0f161ee4",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Zartes Rosé für einen natürlichen, gepflegten Look.",
+     "label": "Текст",
+     "hint": "Maniküre Gellack Natur Natürliches Rosé Zartes Rosé für einen natürlichen, gepflegten Look. Buchen →",
+     "n": 1,
+     "grp": 266540
+    },
+    {
+     "k": "img:pf-05.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-05.webp",
+     "label": "Фото",
+     "hint": "Gellack Maniküre einfarbig – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 267316
+    },
+    {
+     "k": "arb-9cedf4d5",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Einfarbig",
+     "n": 1,
+     "grp": 267316
+    },
+    {
+     "k": "arb-f9a6998d",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Einfarbig",
+     "n": 1,
+     "grp": 267316
+    },
+    {
+     "k": "arb-f35436ca",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Einfarbig",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Einfarbig",
+     "n": 1,
+     "grp": 267316
+    },
+    {
+     "k": "arb-49c30682",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Bordeaux",
+     "label": "Подзаголовок",
+     "hint": "Maniküre Gellack Einfarbig Bordeaux Tiefes Bordeaux in einer Farbe, glänzend und gleichmässig. Buchen →",
+     "n": 1,
+     "grp": 267316
+    },
+    {
+     "k": "arb-d2905395",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Tiefes Bordeaux in einer Farbe, glänzend und gleichmässig.",
+     "label": "Текст",
+     "hint": "Maniküre Gellack Einfarbig Bordeaux Tiefes Bordeaux in einer Farbe, glänzend und gleichmässig. Buchen →",
+     "n": 1,
+     "grp": 267316
+    },
+    {
+     "k": "img:pf-24.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-24.webp",
+     "label": "Фото",
+     "hint": "Gellack Maniküre Schwarz mit Glitzer – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 268084
+    },
+    {
+     "k": "arb-31b25726",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Glitzer",
+     "n": 1,
+     "grp": 268084
+    },
+    {
+     "k": "arb-49f35ef9",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Glitzer",
+     "n": 1,
+     "grp": 268084
+    },
+    {
+     "k": "arb-aef745d7",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Glitzer",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Glitzer",
+     "n": 1,
+     "grp": 268084
+    },
+    {
+     "k": "arb-1c8ee916",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Schwarzer Glitzer",
+     "label": "Подзаголовок",
+     "hint": "Maniküre Gellack Glitzer Schwarzer Glitzer Tiefes Schwarz mit funkelndem Glitzer für besondere Abende. Buchen →",
+     "n": 1,
+     "grp": 268084
+    },
+    {
+     "k": "arb-d49c8c3d",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Tiefes Schwarz mit funkelndem Glitzer für besondere Abende.",
+     "label": "Текст",
+     "hint": "Maniküre Gellack Glitzer Schwarzer Glitzer Tiefes Schwarz mit funkelndem Glitzer für besondere Abende. Buchen →",
+     "n": 1,
+     "grp": 268084
+    },
+    {
+     "k": "img:pf-16.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-16.webp",
+     "label": "Фото",
+     "hint": "Gellack Maniküre Mauve – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 268879
+    },
+    {
+     "k": "arb-61b63f73",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Einfarbig",
+     "n": 1,
+     "grp": 268879
+    },
+    {
+     "k": "arb-5108d5e4",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Einfarbig",
+     "n": 1,
+     "grp": 268879
+    },
+    {
+     "k": "arb-8ad91a3b",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Einfarbig",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Einfarbig",
+     "n": 1,
+     "grp": 268879
+    },
+    {
+     "k": "arb-5d7f0c3d",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Mauve",
+     "label": "Подзаголовок",
+     "hint": "Maniküre Gellack Einfarbig Mauve Zartes Mauve auf kurzen Nägeln, ruhig und edel. Buchen →",
+     "n": 1,
+     "grp": 268879
+    },
+    {
+     "k": "arb-cd505396",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Zartes Mauve auf kurzen Nägeln, ruhig und edel.",
+     "label": "Текст",
+     "hint": "Maniküre Gellack Einfarbig Mauve Zartes Mauve auf kurzen Nägeln, ruhig und edel. Buchen →",
+     "n": 1,
+     "grp": 268879
+    },
+    {
+     "k": "img:pf-11.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-11.webp",
+     "label": "Фото",
+     "hint": "Gellack Maniküre French – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 269624
+    },
+    {
+     "k": "arb-450d825e",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack French",
+     "n": 1,
+     "grp": 269624
+    },
+    {
+     "k": "arb-47490a4e",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack French",
+     "n": 1,
+     "grp": 269624
+    },
+    {
+     "k": "arb-ab8f06a6",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "French",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack French",
+     "n": 1,
+     "grp": 269624
+    },
+    {
+     "k": "arb-57d9fc09",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "French Klassik",
+     "label": "Подзаголовок",
+     "hint": "Maniküre Gellack French French Klassik Klassisches French: schlicht, elegant und gepflegt. Buchen →",
+     "n": 1,
+     "grp": 269624
+    },
+    {
+     "k": "arb-29d45e94",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Klassisches French: schlicht, elegant und gepflegt.",
+     "label": "Текст",
+     "hint": "Maniküre Gellack French French Klassik Klassisches French: schlicht, elegant und gepflegt. Buchen →",
+     "n": 1,
+     "grp": 269624
+    },
+    {
+     "k": "img:pf-20.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-20.webp",
+     "label": "Фото",
+     "hint": "Gellack Maniküre Terrakotta mit Cat Eye – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 270378
+    },
+    {
+     "k": "arb-e2e7150f",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Cat Eye",
+     "n": 1,
+     "grp": 270378
+    },
+    {
+     "k": "arb-26d2d713",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Cat Eye",
+     "n": 1,
+     "grp": 270378
+    },
+    {
+     "k": "arb-8d400511",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Cat Eye",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Cat Eye",
+     "n": 1,
+     "grp": 270378
+    },
+    {
+     "k": "arb-78a58453",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Terrakotta",
+     "label": "Подзаголовок",
+     "hint": "Maniküre Gellack Cat Eye Terrakotta Terrakotta mit Cat-Eye-Akzenten, warm und modern. Buchen →",
+     "n": 1,
+     "grp": 270378
+    },
+    {
+     "k": "arb-9dc5401e",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Terrakotta mit Cat-Eye-Akzenten, warm und modern.",
+     "label": "Текст",
+     "hint": "Maniküre Gellack Cat Eye Terrakotta Terrakotta mit Cat-Eye-Akzenten, warm und modern. Buchen →",
+     "n": 1,
+     "grp": 270378
+    },
+    {
+     "k": "img:pf-21.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-21.webp",
+     "label": "Фото",
+     "hint": "Pediküre mit rotem Gellack – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 271163
+    },
+    {
+     "k": "arb-8fc69650",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Pediküre",
+     "label": "Ярлычок",
+     "hint": "Pediküre Gellack Pflege",
+     "n": 1,
+     "grp": 271163
+    },
+    {
+     "k": "arb-9fdb8c0a",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Pediküre Gellack Pflege",
+     "n": 1,
+     "grp": 271163
+    },
+    {
+     "k": "arb-2f760972",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Pflege",
+     "label": "Ярлычок",
+     "hint": "Pediküre Gellack Pflege",
+     "n": 1,
+     "grp": 271163
+    },
+    {
+     "k": "arb-ecc6123e",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Pediküre Rot",
+     "label": "Подзаголовок",
+     "hint": "Pediküre Gellack Pflege Pediküre Rot Klassisches Rot für gepflegte Füsse. Buchen →",
+     "n": 1,
+     "grp": 271163
+    },
+    {
+     "k": "arb-37c4cbb8",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Klassisches Rot für gepflegte Füsse.",
+     "label": "Текст",
+     "hint": "Pediküre Gellack Pflege Pediküre Rot Klassisches Rot für gepflegte Füsse. Buchen →",
+     "n": 1,
+     "grp": 271163
+    },
+    {
+     "k": "img:pf-22.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-22.webp",
+     "label": "Фото",
+     "hint": "Gellack Maniküre Rosé mit Schimmer – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 271907
+    },
+    {
+     "k": "arb-3da21255",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Schimmer",
+     "n": 1,
+     "grp": 271907
+    },
+    {
+     "k": "arb-c09a7e97",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Schimmer",
+     "n": 1,
+     "grp": 271907
+    },
+    {
+     "k": "arb-c4e7d2f9",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Schimmer",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Schimmer",
+     "n": 1,
+     "grp": 271907
+    },
+    {
+     "k": "arb-47eb4038",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Rosé Schimmer",
+     "label": "Подзаголовок",
+     "hint": "Maniküre Gellack Schimmer Rosé Schimmer Milchiges Rosé mit feinem Schimmer, dezent und festlich. Buchen →",
+     "n": 1,
+     "grp": 271907
+    },
+    {
+     "k": "arb-8f8901ed",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Milchiges Rosé mit feinem Schimmer, dezent und festlich.",
+     "label": "Текст",
+     "hint": "Maniküre Gellack Schimmer Rosé Schimmer Milchiges Rosé mit feinem Schimmer, dezent und festlich. Buchen →",
+     "n": 1,
+     "grp": 271907
+    },
+    {
+     "k": "img:pf-25.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-25.webp",
+     "label": "Фото",
+     "hint": "Gellack Maniküre Flieder mit Holo-Glitzer – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 272693
+    },
+    {
+     "k": "arb-0deead44",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Glitzer",
+     "n": 1,
+     "grp": 272693
+    },
+    {
+     "k": "arb-d4c2fac4",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Glitzer",
+     "n": 1,
+     "grp": 272693
+    },
+    {
+     "k": "arb-b985c46e",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Glitzer",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Glitzer",
+     "n": 1,
+     "grp": 272693
+    },
+    {
+     "k": "arb-8aa4596f",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Flieder Holo",
+     "label": "Подзаголовок",
+     "hint": "Maniküre Gellack Glitzer Flieder Holo Flieder mit holografischem Glitzer, verspielt und glamourös. Buchen →",
+     "n": 1,
+     "grp": 272693
+    },
+    {
+     "k": "arb-e8ce99cb",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Flieder mit holografischem Glitzer, verspielt und glamourös.",
+     "label": "Текст",
+     "hint": "Maniküre Gellack Glitzer Flieder Holo Flieder mit holografischem Glitzer, verspielt und glamourös. Buchen →",
+     "n": 1,
+     "grp": 272693
+    },
+    {
+     "k": "img:pf-18.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-18.webp",
+     "label": "Фото",
+     "hint": "Gellack Maniküre Weinrot – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 273494
+    },
+    {
+     "k": "arb-66d06616",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Einfarbig",
+     "n": 1,
+     "grp": 273494
+    },
+    {
+     "k": "arb-d09b3e34",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Einfarbig",
+     "n": 1,
+     "grp": 273494
+    },
+    {
+     "k": "arb-c1232f2f",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Einfarbig",
+     "label": "Ярлычок",
+     "hint": "Maniküre Gellack Einfarbig",
+     "n": 1,
+     "grp": 273494
+    },
+    {
+     "k": "arb-cfab8183",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Weinrot",
+     "label": "Подзаголовок",
+     "hint": "Maniküre Gellack Einfarbig Weinrot Sattes Weinrot in eckiger Form, glänzend und gleichmässig. Buchen →",
+     "n": 1,
+     "grp": 273494
+    },
+    {
+     "k": "arb-1cf2af49",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Sattes Weinrot in eckiger Form, glänzend und gleichmässig.",
+     "label": "Текст",
+     "hint": "Maniküre Gellack Einfarbig Weinrot Sattes Weinrot in eckiger Form, glänzend und gleichmässig. Buchen →",
+     "n": 1,
+     "grp": 273494
+    },
+    {
+     "k": "img:pf-23.webp",
+     "sec": "arbeiten",
+     "kind": "img",
+     "v": "pf-23.webp",
+     "label": "Фото",
+     "hint": "Pediküre mit weissem Gellack – Arbeit von Tetiana in Näfels",
+     "n": 1,
+     "grp": 274256
+    },
+    {
+     "k": "arb-439c13b2",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Pediküre",
+     "label": "Ярлычок",
+     "hint": "Pediküre Gellack Pflege",
+     "n": 1,
+     "grp": 274256
+    },
+    {
+     "k": "arb-4c670cf7",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Gellack",
+     "label": "Ярлычок",
+     "hint": "Pediküre Gellack Pflege",
+     "n": 1,
+     "grp": 274256
+    },
+    {
+     "k": "arb-d4300814",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Pflege",
+     "label": "Ярлычок",
+     "hint": "Pediküre Gellack Pflege",
+     "n": 1,
+     "grp": 274256
+    },
+    {
+     "k": "arb-e86a1d85",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Pediküre Weiss",
+     "label": "Подзаголовок",
+     "hint": "Pediküre Gellack Pflege Pediküre Weiss Reines Weiss für frische, gepflegte Füsse. Buchen →",
+     "n": 1,
+     "grp": 274256
+    },
+    {
+     "k": "arb-ffba82b5",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Reines Weiss für frische, gepflegte Füsse.",
+     "label": "Текст",
+     "hint": "Pediküre Gellack Pflege Pediküre Weiss Reines Weiss für frische, gepflegte Füsse. Buchen →",
+     "n": 1,
+     "grp": 274256
+    },
+    {
+     "k": "arb-773261ba",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "← Ziehen →",
+     "label": "Текст",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "arb-984c29d1",
+     "sec": "arbeiten",
+     "kind": "text",
+     "v": "Ihr Wunschlook ist dabei? Auf Treatwell sehen Sie alle freien Termine.",
+     "label": "Текст",
+     "hint": "Mehr auf Instagram Ihr Wunschlook ist dabei? Auf Treatwell sehen Sie alle freien Termine.",
+     "n": 1,
+     "grp": 0
+    }
+   ]
+  },
+  {
+   "id": "preise",
+   "title": "5. Цены",
+   "fields": [
+    {
+     "k": "pre-a45590c3",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Preise",
+     "label": "Надзаголовок",
+     "hint": "Preise Was kosten Maniküre & Pediküre in Näfels? Auch für Herren: klassische Maniküre und Pediküre, diskret und gepflegt. Termin buchen → Pr",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "pre-f889362f",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Was kosten",
+     "label": "Заголовок",
+     "hint": "Was kosten Maniküre & Pediküre in Näfels?",
+     "n": 1,
+     "grp": 295358
+    },
+    {
+     "k": "pre-d9769154",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Maniküre & Pediküre",
+     "label": "Заголовок",
+     "hint": "Was kosten Maniküre & Pediküre in Näfels?",
+     "n": 1,
+     "grp": 295358
+    },
+    {
+     "k": "pre-5b788d25",
+     "sec": "preise",
+     "kind": "text",
+     "v": "in Näfels?",
+     "label": "Заголовок",
+     "hint": "Was kosten Maniküre & Pediküre in Näfels?",
+     "n": 1,
+     "grp": 295358
+    },
+    {
+     "k": "pre-70cdf4db",
+     "sec": "preise",
+     "kind": "rich",
+     "v": "<b>Auch für Herren:</b> klassische Maniküre und Pediküre, diskret und gepflegt.",
+     "label": "Текст",
+     "hint": "Preise Was kosten Maniküre & Pediküre in Näfels? Auch für Herren: klassische Maniküre und Pediküre, diskret und gepflegt. Termin buchen → Pr",
+     "n": 1,
+     "grp": 0,
+     "tag": "b"
+    },
+    {
+     "k": "pre-33ca2ee3",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Termin buchen",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "pre-a52c925f",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Preise aktualisiert: November 2026",
+     "label": "Текст",
+     "hint": "Termin buchen → Preise aktualisiert: November 2026",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "pre-5358dee3",
+     "sec": "preise",
+     "kind": "letters",
+     "v": "Preisliste",
+     "label": "Фраза (появляется по буквам)",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "pre-b051b05a",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Maniküre",
+     "label": "Вкладка (длинно)",
+     "hint": "Maniküre Maniküre",
+     "n": 2,
+     "grp": 296562
+    },
+    {
+     "k": "pre-0edb764a",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Gel-Verlängerung",
+     "label": "Вкладка (длинно)",
+     "hint": "Gel-Verlängerung Gel",
+     "n": 1,
+     "grp": 296562
+    },
+    {
+     "k": "pre-00d0f1d4",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Gel",
+     "label": "Вкладка (коротко, телефон)",
+     "hint": "Gel-Verlängerung Gel",
+     "n": 1,
+     "grp": 296562
+    },
+    {
+     "k": "pre-cda8e5c1",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Pediküre",
+     "label": "Вкладка (длинно)",
+     "hint": "Pediküre Pediküre",
+     "n": 2,
+     "grp": 296562
+    },
+    {
+     "k": "pre-ad6d48f2",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Brauen & Wimpern",
+     "label": "Вкладка (длинно)",
+     "hint": "Brauen & Wimpern Brauen",
+     "n": 1,
+     "grp": 296562
+    },
+    {
+     "k": "pre-6cb85fa1",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Brauen",
+     "label": "Вкладка (коротко, телефон)",
+     "hint": "Brauen & Wimpern Brauen",
+     "n": 1,
+     "grp": 296562
+    },
+    {
+     "k": "pre-d2dc5dc7",
+     "sec": "preise",
+     "kind": "text",
+     "v": "New SPA Maniküre",
+     "label": "Группа услуг",
+     "hint": "New SPA Maniküre ab CHF 60",
+     "n": 1,
+     "grp": 297608
+    },
+    {
+     "k": "pre-5426cf8a",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ab CHF 60",
+     "label": "Цена «от»",
+     "hint": "New SPA Maniküre ab CHF 60",
+     "n": 1,
+     "grp": 297608
+    },
+    {
+     "k": "pre-bc14f097",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Klassik ohne Lack",
+     "label": "Услуга",
+     "hint": "Klassik ohne Lack CHF 60",
+     "n": 1,
+     "grp": 297608
+    },
+    {
+     "k": "pre-c511cca1",
+     "sec": "preise",
+     "kind": "text",
+     "v": "60",
+     "label": "Цена, CHF",
+     "hint": "Klassik ohne Lack CHF 60",
+     "n": 1,
+     "grp": 297608
+    },
+    {
+     "k": "pre-227c1d7a",
+     "sec": "preise",
+     "kind": "text",
+     "v": "mit Lack",
+     "label": "Услуга",
+     "hint": "mit Lack CHF 70",
+     "n": 1,
+     "grp": 297608
+    },
+    {
+     "k": "pre-d6704267",
+     "sec": "preise",
+     "kind": "text",
+     "v": "70",
+     "label": "Цена, CHF",
+     "hint": "mit Lack CHF 70",
+     "n": 1,
+     "grp": 297608
+    },
+    {
+     "k": "pre-ea4aa79d",
+     "sec": "preise",
+     "kind": "text",
+     "v": "mit Gellack",
+     "label": "Услуга",
+     "hint": "mit Gellack CHF 100",
+     "n": 1,
+     "grp": 297608
+    },
+    {
+     "k": "pre-e6ab9445",
+     "sec": "preise",
+     "kind": "text",
+     "v": "100",
+     "label": "Цена, CHF",
+     "hint": "mit Gellack CHF 100",
+     "n": 1,
+     "grp": 297608
+    },
+    {
+     "k": "pre-b03026b4",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Klassik Maniküre",
+     "label": "Группа услуг",
+     "hint": "Klassik Maniküre ab CHF 40",
+     "n": 1,
+     "grp": 298115
+    },
+    {
+     "k": "pre-fc540c54",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ab CHF 40",
+     "label": "Цена «от»",
+     "hint": "Klassik Maniküre ab CHF 40",
+     "n": 1,
+     "grp": 298115
+    },
+    {
+     "k": "pre-798d5b46",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Damen",
+     "label": "Услуга",
+     "hint": "Damen CHF 40",
+     "n": 1,
+     "grp": 298115
+    },
+    {
+     "k": "pre-494a9841",
+     "sec": "preise",
+     "kind": "text",
+     "v": "40",
+     "label": "Цена, CHF",
+     "hint": "Damen CHF 40",
+     "n": 1,
+     "grp": 298115
+    },
+    {
+     "k": "pre-952b5436",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Herren",
+     "label": "Услуга",
+     "hint": "Herren CHF 50",
+     "n": 1,
+     "grp": 298115
+    },
+    {
+     "k": "pre-9234e23f",
+     "sec": "preise",
+     "kind": "text",
+     "v": "50",
+     "label": "Цена, CHF",
+     "hint": "Herren CHF 50",
+     "n": 1,
+     "grp": 298115
+    },
+    {
+     "k": "pre-63367fae",
+     "sec": "preise",
+     "kind": "text",
+     "v": "mit Lack & Pflege",
+     "label": "Услуга",
+     "hint": "mit Lack & Pflege CHF 50",
+     "n": 1,
+     "grp": 298115
+    },
+    {
+     "k": "pre-3ac0b408",
+     "sec": "preise",
+     "kind": "text",
+     "v": "50",
+     "label": "Цена, CHF",
+     "hint": "mit Lack & Pflege CHF 50",
+     "n": 1,
+     "grp": 298115
+    },
+    {
+     "k": "pre-d88908d2",
+     "sec": "preise",
+     "kind": "text",
+     "v": "mit Lack ohne Pflege",
+     "label": "Услуга",
+     "hint": "mit Lack ohne Pflege CHF 40",
+     "n": 1,
+     "grp": 298115
+    },
+    {
+     "k": "pre-19e349ee",
+     "sec": "preise",
+     "kind": "text",
+     "v": "40",
+     "label": "Цена, CHF",
+     "hint": "mit Lack ohne Pflege CHF 40",
+     "n": 1,
+     "grp": 298115
+    },
+    {
+     "k": "pre-83edcc63",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Gellack Maniküre",
+     "label": "Группа услуг",
+     "hint": "Gellack Maniküre ab CHF 50",
+     "n": 1,
+     "grp": 298741
+    },
+    {
+     "k": "pre-c4bad14c",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ab CHF 50",
+     "label": "Цена «от»",
+     "hint": "Gellack Maniküre ab CHF 50",
+     "n": 1,
+     "grp": 298741
+    },
+    {
+     "k": "pre-2458c38d",
+     "sec": "preise",
+     "kind": "text",
+     "v": "einfarbig",
+     "label": "Услуга",
+     "hint": "einfarbig CHF 80",
+     "n": 1,
+     "grp": 298741
+    },
+    {
+     "k": "pre-e5c3de69",
+     "sec": "preise",
+     "kind": "text",
+     "v": "80",
+     "label": "Цена, CHF",
+     "hint": "einfarbig CHF 80",
+     "n": 1,
+     "grp": 298741
+    },
+    {
+     "k": "pre-e0f53a55",
+     "sec": "preise",
+     "kind": "text",
+     "v": "French",
+     "label": "Услуга",
+     "hint": "French CHF 90",
+     "n": 1,
+     "grp": 298741
+    },
+    {
+     "k": "pre-bbaa5758",
+     "sec": "preise",
+     "kind": "text",
+     "v": "90",
+     "label": "Цена, CHF",
+     "hint": "French CHF 90",
+     "n": 1,
+     "grp": 298741
+    },
+    {
+     "k": "pre-a2cec944",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ohne Pflege, einfarbig",
+     "label": "Услуга",
+     "hint": "ohne Pflege, einfarbig CHF 50",
+     "n": 1,
+     "grp": 298741
+    },
+    {
+     "k": "pre-858f9fef",
+     "sec": "preise",
+     "kind": "text",
+     "v": "50",
+     "label": "Цена, CHF",
+     "hint": "ohne Pflege, einfarbig CHF 50",
+     "n": 1,
+     "grp": 298741
+    },
+    {
+     "k": "pre-61e35ac8",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ohne Pflege, French",
+     "label": "Услуга",
+     "hint": "ohne Pflege, French CHF 60",
+     "n": 1,
+     "grp": 298741
+    },
+    {
+     "k": "pre-d2eb64c4",
+     "sec": "preise",
+     "kind": "text",
+     "v": "60",
+     "label": "Цена, CHF",
+     "hint": "ohne Pflege, French CHF 60",
+     "n": 1,
+     "grp": 298741
+    },
+    {
+     "k": "pre-7411df9a",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Gellack entfernen",
+     "label": "Группа услуг",
+     "hint": "Gellack entfernen ab CHF 30",
+     "n": 1,
+     "grp": 299371
+    },
+    {
+     "k": "pre-a66386ab",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ab CHF 30",
+     "label": "Цена «от»",
+     "hint": "Gellack entfernen ab CHF 30",
+     "n": 1,
+     "grp": 299371
+    },
+    {
+     "k": "pre-a93a36ef",
+     "sec": "preise",
+     "kind": "text",
+     "v": "mit Pflege",
+     "label": "Услуга",
+     "hint": "mit Pflege CHF 50",
+     "n": 1,
+     "grp": 299371
+    },
+    {
+     "k": "pre-3e89dd66",
+     "sec": "preise",
+     "kind": "text",
+     "v": "50",
+     "label": "Цена, CHF",
+     "hint": "mit Pflege CHF 50",
+     "n": 1,
+     "grp": 299371
+    },
+    {
+     "k": "pre-3d0b326f",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ohne Pflege",
+     "label": "Услуга",
+     "hint": "ohne Pflege CHF 30",
+     "n": 1,
+     "grp": 299371
+    },
+    {
+     "k": "pre-96f8ea04",
+     "sec": "preise",
+     "kind": "text",
+     "v": "30",
+     "label": "Цена, CHF",
+     "hint": "ohne Pflege CHF 30",
+     "n": 1,
+     "grp": 299371
+    },
+    {
+     "k": "pre-ea75d1a4",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Verlängerung & Auffüllen",
+     "label": "Группа услуг",
+     "hint": "Verlängerung & Auffüllen ab CHF 80",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-48e1715f",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ab CHF 80",
+     "label": "Цена «от»",
+     "hint": "Verlängerung & Auffüllen ab CHF 80",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-73bd089f",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Kurz bis mittel. Auffüllen = Korrektur nach 3–4 Wochen.",
+     "label": "Текст",
+     "hint": "Kurz bis mittel. Auffüllen = Korrektur nach 3–4 Wochen. Leistung Verlängerung Auffüllen Nature ohne Farbe CHF 90 CHF 80 Einfarbig CHF 100 CH",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-c1445eb3",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Leistung",
+     "label": "Текст",
+     "hint": "Leistung Verlängerung Auffüllen",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-073a8861",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Verlängerung",
+     "label": "Текст",
+     "hint": "Leistung Verlängerung Auffüllen",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-a19ef2ac",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Auffüllen",
+     "label": "Текст",
+     "hint": "Leistung Verlängerung Auffüllen",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-733a2103",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Nature ohne Farbe",
+     "label": "Услуга",
+     "hint": "Nature ohne Farbe CHF 90 CHF 80",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-05de5e9a",
+     "sec": "preise",
+     "kind": "text",
+     "v": "90",
+     "label": "Цена, CHF",
+     "hint": "Nature ohne Farbe CHF 90 CHF 80",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-e92fc129",
+     "sec": "preise",
+     "kind": "text",
+     "v": "80",
+     "label": "Цена, CHF",
+     "hint": "Nature ohne Farbe CHF 90 CHF 80",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-e41b557e",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Einfarbig",
+     "label": "Услуга",
+     "hint": "Einfarbig CHF 100 CHF 90",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-f8f73961",
+     "sec": "preise",
+     "kind": "text",
+     "v": "100",
+     "label": "Цена, CHF",
+     "hint": "Einfarbig CHF 100 CHF 90",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-575a307c",
+     "sec": "preise",
+     "kind": "text",
+     "v": "90",
+     "label": "Цена, CHF",
+     "hint": "Einfarbig CHF 100 CHF 90",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-03c39a90",
+     "sec": "preise",
+     "kind": "text",
+     "v": "French",
+     "label": "Услуга",
+     "hint": "French CHF 110 CHF 100",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-7a33ebc0",
+     "sec": "preise",
+     "kind": "text",
+     "v": "110",
+     "label": "Цена, CHF",
+     "hint": "French CHF 110 CHF 100",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-7f6efc30",
+     "sec": "preise",
+     "kind": "text",
+     "v": "100",
+     "label": "Цена, CHF",
+     "hint": "French CHF 110 CHF 100",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-41e88c87",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Extra lang ohne Farbe",
+     "label": "Услуга",
+     "hint": "Extra lang ohne Farbe CHF 120 CHF 110",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-6548a361",
+     "sec": "preise",
+     "kind": "text",
+     "v": "120",
+     "label": "Цена, CHF",
+     "hint": "Extra lang ohne Farbe CHF 120 CHF 110",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-bd3a9c0b",
+     "sec": "preise",
+     "kind": "text",
+     "v": "110",
+     "label": "Цена, CHF",
+     "hint": "Extra lang ohne Farbe CHF 120 CHF 110",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-221bfcfa",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Extra lang einfarbig",
+     "label": "Услуга",
+     "hint": "Extra lang einfarbig CHF 130 CHF 120",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-9473bdad",
+     "sec": "preise",
+     "kind": "text",
+     "v": "130",
+     "label": "Цена, CHF",
+     "hint": "Extra lang einfarbig CHF 130 CHF 120",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-78306789",
+     "sec": "preise",
+     "kind": "text",
+     "v": "120",
+     "label": "Цена, CHF",
+     "hint": "Extra lang einfarbig CHF 130 CHF 120",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-929692b9",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Extra lang French",
+     "label": "Услуга",
+     "hint": "Extra lang French CHF 150 CHF 140",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-583eb090",
+     "sec": "preise",
+     "kind": "text",
+     "v": "150",
+     "label": "Цена, CHF",
+     "hint": "Extra lang French CHF 150 CHF 140",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-bb6f8ad3",
+     "sec": "preise",
+     "kind": "text",
+     "v": "140",
+     "label": "Цена, CHF",
+     "hint": "Extra lang French CHF 150 CHF 140",
+     "n": 1,
+     "grp": 299867
+    },
+    {
+     "k": "pre-3d34352f",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Extras",
+     "label": "Группа услуг",
+     "hint": "Extras ab CHF 20",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-ab2768ba",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ab CHF 20",
+     "label": "Цена «от»",
+     "hint": "Extras ab CHF 20",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-d386e438",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Entfernen ohne Pflege",
+     "label": "Услуга",
+     "hint": "Entfernen ohne Pflege CHF 50",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-e630b4ef",
+     "sec": "preise",
+     "kind": "text",
+     "v": "50",
+     "label": "Цена, CHF",
+     "hint": "Entfernen ohne Pflege CHF 50",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-40c376b0",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Entfernen mit Pflege",
+     "label": "Услуга",
+     "hint": "Entfernen mit Pflege CHF 70",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-460f871d",
+     "sec": "preise",
+     "kind": "text",
+     "v": "70",
+     "label": "Цена, CHF",
+     "hint": "Entfernen mit Pflege CHF 70",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-0a305b4d",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Nagel-Reparatur",
+     "label": "Услуга",
+     "hint": "Nagel-Reparatur CHF 20",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-609710d3",
+     "sec": "preise",
+     "kind": "text",
+     "v": "20",
+     "label": "Цена, CHF",
+     "hint": "Nagel-Reparatur CHF 20",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-7f114199",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Nageldesign bis 4 Nägel",
+     "label": "Услуга",
+     "hint": "Nageldesign bis 4 Nägel CHF 20",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-9cbb4712",
+     "sec": "preise",
+     "kind": "text",
+     "v": "20",
+     "label": "Цена, CHF",
+     "hint": "Nageldesign bis 4 Nägel CHF 20",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-dc61307d",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Nageldesign bis 10 Nägel",
+     "label": "Услуга",
+     "hint": "Nageldesign bis 10 Nägel CHF 30",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-6ee47c13",
+     "sec": "preise",
+     "kind": "text",
+     "v": "30",
+     "label": "Цена, CHF",
+     "hint": "Nageldesign bis 10 Nägel CHF 30",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-d29fd082",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Nail Art bis 4 Nägel",
+     "label": "Услуга",
+     "hint": "Nail Art bis 4 Nägel CHF 30",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-d714c13e",
+     "sec": "preise",
+     "kind": "text",
+     "v": "30",
+     "label": "Цена, CHF",
+     "hint": "Nail Art bis 4 Nägel CHF 30",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-3ea67643",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Nail Art bis 10 Nägel",
+     "label": "Услуга",
+     "hint": "Nail Art bis 10 Nägel CHF 50",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-b348b8d2",
+     "sec": "preise",
+     "kind": "text",
+     "v": "50",
+     "label": "Цена, CHF",
+     "hint": "Nail Art bis 10 Nägel CHF 50",
+     "n": 1,
+     "grp": 301249
+    },
+    {
+     "k": "pre-90c07581",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Klassik Pediküre",
+     "label": "Группа услуг",
+     "hint": "Klassik Pediküre ab CHF 70",
+     "n": 1,
+     "grp": 302379
+    },
+    {
+     "k": "pre-e3c91b51",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ab CHF 70",
+     "label": "Цена «от»",
+     "hint": "Klassik Pediküre ab CHF 70",
+     "n": 1,
+     "grp": 302379
+    },
+    {
+     "k": "pre-769445e9",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Damen",
+     "label": "Услуга",
+     "hint": "Damen CHF 70",
+     "n": 1,
+     "grp": 302379
+    },
+    {
+     "k": "pre-79e63507",
+     "sec": "preise",
+     "kind": "text",
+     "v": "70",
+     "label": "Цена, CHF",
+     "hint": "Damen CHF 70",
+     "n": 1,
+     "grp": 302379
+    },
+    {
+     "k": "pre-376f8249",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Herren",
+     "label": "Услуга",
+     "hint": "Herren CHF 80",
+     "n": 1,
+     "grp": 302379
+    },
+    {
+     "k": "pre-440a1106",
+     "sec": "preise",
+     "kind": "text",
+     "v": "80",
+     "label": "Цена, CHF",
+     "hint": "Herren CHF 80",
+     "n": 1,
+     "grp": 302379
+    },
+    {
+     "k": "pre-9c2c370b",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Pediküre mit Lack",
+     "label": "Группа услуг",
+     "hint": "Pediküre mit Lack ab CHF 40",
+     "n": 1,
+     "grp": 302756
+    },
+    {
+     "k": "pre-3bfe5d59",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ab CHF 40",
+     "label": "Цена «от»",
+     "hint": "Pediküre mit Lack ab CHF 40",
+     "n": 1,
+     "grp": 302756
+    },
+    {
+     "k": "pre-5b6f028c",
+     "sec": "preise",
+     "kind": "text",
+     "v": "mit Pflege",
+     "label": "Услуга",
+     "hint": "mit Pflege CHF 80",
+     "n": 1,
+     "grp": 302756
+    },
+    {
+     "k": "pre-aaf68d73",
+     "sec": "preise",
+     "kind": "text",
+     "v": "80",
+     "label": "Цена, CHF",
+     "hint": "mit Pflege CHF 80",
+     "n": 1,
+     "grp": 302756
+    },
+    {
+     "k": "pre-05bb6198",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ohne Pflege",
+     "label": "Услуга",
+     "hint": "ohne Pflege CHF 40",
+     "n": 1,
+     "grp": 302756
+    },
+    {
+     "k": "pre-cf08612c",
+     "sec": "preise",
+     "kind": "text",
+     "v": "40",
+     "label": "Цена, CHF",
+     "hint": "ohne Pflege CHF 40",
+     "n": 1,
+     "grp": 302756
+    },
+    {
+     "k": "pre-ea90b844",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Pediküre mit Gellack & Pflege",
+     "label": "Группа услуг",
+     "hint": "Pediküre mit Gellack & Pflege ab CHF 100",
+     "n": 1,
+     "grp": 303144
+    },
+    {
+     "k": "pre-5dcb1ccb",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ab CHF 100",
+     "label": "Цена «от»",
+     "hint": "Pediküre mit Gellack & Pflege ab CHF 100",
+     "n": 1,
+     "grp": 303144
+    },
+    {
+     "k": "pre-6ecc4b1a",
+     "sec": "preise",
+     "kind": "text",
+     "v": "einfarbig",
+     "label": "Услуга",
+     "hint": "einfarbig CHF 100",
+     "n": 1,
+     "grp": 303144
+    },
+    {
+     "k": "pre-d994aed8",
+     "sec": "preise",
+     "kind": "text",
+     "v": "100",
+     "label": "Цена, CHF",
+     "hint": "einfarbig CHF 100",
+     "n": 1,
+     "grp": 303144
+    },
+    {
+     "k": "pre-ae300b72",
+     "sec": "preise",
+     "kind": "text",
+     "v": "French",
+     "label": "Услуга",
+     "hint": "French CHF 110",
+     "n": 1,
+     "grp": 303144
+    },
+    {
+     "k": "pre-ffa0dcc6",
+     "sec": "preise",
+     "kind": "text",
+     "v": "110",
+     "label": "Цена, CHF",
+     "hint": "French CHF 110",
+     "n": 1,
+     "grp": 303144
+    },
+    {
+     "k": "pre-2eff57df",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Gellack ohne Pflege",
+     "label": "Группа услуг",
+     "hint": "Gellack ohne Pflege ab CHF 50",
+     "n": 1,
+     "grp": 303545
+    },
+    {
+     "k": "pre-54f31fd1",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ab CHF 50",
+     "label": "Цена «от»",
+     "hint": "Gellack ohne Pflege ab CHF 50",
+     "n": 1,
+     "grp": 303545
+    },
+    {
+     "k": "pre-686ec0ad",
+     "sec": "preise",
+     "kind": "text",
+     "v": "einfarbig",
+     "label": "Услуга",
+     "hint": "einfarbig CHF 50",
+     "n": 1,
+     "grp": 303545
+    },
+    {
+     "k": "pre-65f8755f",
+     "sec": "preise",
+     "kind": "text",
+     "v": "50",
+     "label": "Цена, CHF",
+     "hint": "einfarbig CHF 50",
+     "n": 1,
+     "grp": 303545
+    },
+    {
+     "k": "pre-6f73e4ba",
+     "sec": "preise",
+     "kind": "text",
+     "v": "French",
+     "label": "Услуга",
+     "hint": "French CHF 55",
+     "n": 1,
+     "grp": 303545
+    },
+    {
+     "k": "pre-e8701128",
+     "sec": "preise",
+     "kind": "text",
+     "v": "55",
+     "label": "Цена, CHF",
+     "hint": "French CHF 55",
+     "n": 1,
+     "grp": 303545
+    },
+    {
+     "k": "pre-4d821787",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Augenbrauen",
+     "label": "Группа услуг",
+     "hint": "Augenbrauen ab CHF 20",
+     "n": 1,
+     "grp": 304039
+    },
+    {
+     "k": "pre-94c09a6f",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ab CHF 20",
+     "label": "Цена «от»",
+     "hint": "Augenbrauen ab CHF 20",
+     "n": 1,
+     "grp": 304039
+    },
+    {
+     "k": "pre-9eeef6fa",
+     "sec": "preise",
+     "kind": "text",
+     "v": "zupfen",
+     "label": "Услуга",
+     "hint": "zupfen CHF 20",
+     "n": 1,
+     "grp": 304039
+    },
+    {
+     "k": "pre-c84c24c3",
+     "sec": "preise",
+     "kind": "text",
+     "v": "20",
+     "label": "Цена, CHF",
+     "hint": "zupfen CHF 20",
+     "n": 1,
+     "grp": 304039
+    },
+    {
+     "k": "pre-ab5d2128",
+     "sec": "preise",
+     "kind": "text",
+     "v": "färben",
+     "label": "Услуга",
+     "hint": "färben CHF 25",
+     "n": 1,
+     "grp": 304039
+    },
+    {
+     "k": "pre-2a2276b1",
+     "sec": "preise",
+     "kind": "text",
+     "v": "25",
+     "label": "Цена, CHF",
+     "hint": "färben CHF 25",
+     "n": 1,
+     "grp": 304039
+    },
+    {
+     "k": "pre-0ed314d6",
+     "sec": "preise",
+     "kind": "text",
+     "v": "färben & zupfen",
+     "label": "Услуга",
+     "hint": "färben & zupfen CHF 40",
+     "n": 1,
+     "grp": 304039
+    },
+    {
+     "k": "pre-4d8cec00",
+     "sec": "preise",
+     "kind": "text",
+     "v": "40",
+     "label": "Цена, CHF",
+     "hint": "färben & zupfen CHF 40",
+     "n": 1,
+     "grp": 304039
+    },
+    {
+     "k": "pre-45de7b28",
+     "sec": "preise",
+     "kind": "text",
+     "v": "Wimpern",
+     "label": "Группа услуг",
+     "hint": "Wimpern ab CHF 20",
+     "n": 1,
+     "grp": 304535
+    },
+    {
+     "k": "pre-cf4f7d37",
+     "sec": "preise",
+     "kind": "text",
+     "v": "ab CHF 20",
+     "label": "Цена «от»",
+     "hint": "Wimpern ab CHF 20",
+     "n": 1,
+     "grp": 304535
+    },
+    {
+     "k": "pre-c4abe776",
+     "sec": "preise",
+     "kind": "text",
+     "v": "färben",
+     "label": "Услуга",
+     "hint": "färben CHF 20",
+     "n": 1,
+     "grp": 304535
+    },
+    {
+     "k": "pre-3df074ce",
+     "sec": "preise",
+     "kind": "text",
+     "v": "20",
+     "label": "Цена, CHF",
+     "hint": "färben CHF 20",
+     "n": 1,
+     "grp": 304535
+    },
+    {
+     "k": "pre-50ebc164",
+     "sec": "preise",
+     "kind": "text",
+     "v": "↓ weiter scrollen",
+     "label": "Текст",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    }
+   ]
+  },
+  {
+   "id": "bewertungen",
+   "title": "6. Отзывы",
+   "fields": [
+    {
+     "k": "bew-518672eb",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Bewertungen",
+     "label": "Надзаголовок",
+     "hint": "Bewertungen Was sagen Kundinnen & Kunden über Tetiana? 5.0 ★ ★ ★ ★ ★ 64 Bewertungen auf Treatwell, von verifizierten Kundinnen und Kunden Sa",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "bew-127da616",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Was sagen",
+     "label": "Заголовок",
+     "hint": "Was sagen Kundinnen & Kunden über Tetiana?",
+     "n": 1,
+     "grp": 305344
+    },
+    {
+     "k": "bew-037cf5d0",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Kundinnen & Kunden",
+     "label": "Заголовок",
+     "hint": "Was sagen Kundinnen & Kunden über Tetiana?",
+     "n": 1,
+     "grp": 305344
+    },
+    {
+     "k": "bew-194cb908",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "über Tetiana?",
+     "label": "Заголовок",
+     "hint": "Was sagen Kundinnen & Kunden über Tetiana?",
+     "n": 1,
+     "grp": 305344
+    },
+    {
+     "k": "bew-cb206920",
+     "sec": "bewertungen",
+     "kind": "rich",
+     "v": "<b>64 Bewertungen</b> auf Treatwell,<br>von verifizierten Kundinnen und Kunden",
+     "label": "Текст",
+     "hint": "★ ★ ★ ★ ★ 64 Bewertungen auf Treatwell, von verifizierten Kundinnen und Kunden",
+     "n": 1,
+     "grp": 0,
+     "tag": "b"
+    },
+    {
+     "k": "bew-dbcfc30f",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Sauberkeit",
+     "label": "Текст",
+     "hint": "Sauberkeit 0.0",
+     "n": 1,
+     "grp": 305935
+    },
+    {
+     "k": "bew-0a5aed4c",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Service",
+     "label": "Текст",
+     "hint": "Service 0.0",
+     "n": 1,
+     "grp": 306056
+    },
+    {
+     "k": "bew-c1d66e66",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Ambiente",
+     "label": "Текст",
+     "hint": "Ambiente 0.0",
+     "n": 1,
+     "grp": 306174
+    },
+    {
+     "k": "bew-37fbc722",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Alle 64 Bewertungen lesen",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "bew-f7841c75",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Isabella",
+     "label": "Имя",
+     "hint": "Isabella Pediküre",
+     "n": 6,
+     "grp": 306823
+    },
+    {
+     "k": "bew-626f59ef",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Pediküre",
+     "label": "Услуга в отзыве",
+     "hint": "Isabella Pediküre",
+     "n": 6,
+     "grp": 306823
+    },
+    {
+     "k": "bew-f01284a8",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "«Tetiana hat sich viel Zeit genommen und mit ihrem sorgfältigen und professionellen Geschick meinen Füssen einen wunderbaren Sommerlook geschenkt.»",
+     "label": "Текст отзыва",
+     "hint": "I Isabella Pediküre ★★★★★ «Tetiana hat sich viel Zeit genommen und mit ihrem sorgfältigen und professionellen Geschick meinen Füssen einen w",
+     "n": 6,
+     "grp": 306823
+    },
+    {
+     "k": "bew-0ab20883",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Caroline",
+     "label": "Имя",
+     "hint": "Caroline Nägel auffüllen",
+     "n": 4,
+     "grp": 307516
+    },
+    {
+     "k": "bew-f7e79430",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Nägel auffüllen",
+     "label": "Услуга в отзыве",
+     "hint": "Caroline Nägel auffüllen",
+     "n": 4,
+     "grp": 307516
+    },
+    {
+     "k": "bew-40208189",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "«Tetiana macht die besten Nägel – und fertig. Man bekommt nur Komplimente.»",
+     "label": "Текст отзыва",
+     "hint": "C Caroline Nägel auffüllen ★★★★★ «Tetiana macht die besten Nägel – und fertig. Man bekommt nur Komplimente.»",
+     "n": 4,
+     "grp": 307516
+    },
+    {
+     "k": "bew-a32afd8b",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Daniela",
+     "label": "Имя",
+     "hint": "Daniela Nägel auffüllen",
+     "n": 6,
+     "grp": 308144
+    },
+    {
+     "k": "bew-0c760649",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Nägel auffüllen",
+     "label": "Услуга в отзыве",
+     "hint": "Daniela Nägel auffüllen",
+     "n": 6,
+     "grp": 308144
+    },
+    {
+     "k": "bew-fae3e29a",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "«Sehr angenehm und Tetiana hat es wie immer sehr professionell gemacht – danke.»",
+     "label": "Текст отзыва",
+     "hint": "D Daniela Nägel auffüllen ★★★★★ «Sehr angenehm und Tetiana hat es wie immer sehr professionell gemacht – danke.»",
+     "n": 6,
+     "grp": 308144
+    },
+    {
+     "k": "bew-45b84325",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Anna",
+     "label": "Имя",
+     "hint": "Anna Pediküre",
+     "n": 4,
+     "grp": 310856
+    },
+    {
+     "k": "bew-9631bd97",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Pediküre",
+     "label": "Услуга в отзыве",
+     "hint": "Anna Pediküre",
+     "n": 4,
+     "grp": 310856
+    },
+    {
+     "k": "bew-eada93c1",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "«Noch nie eine derart professionelle Mani- und Pediküre erhalten. Danke, Tetiana.»",
+     "label": "Текст отзыва",
+     "hint": "A Anna Pediküre ★★★★★ «Noch nie eine derart professionelle Mani- und Pediküre erhalten. Danke, Tetiana.»",
+     "n": 4,
+     "grp": 310856
+    },
+    {
+     "k": "bew-1f318ec4",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Caroline",
+     "label": "Имя",
+     "hint": "Caroline Nägel auffüllen",
+     "n": 6,
+     "grp": 311480
+    },
+    {
+     "k": "bew-bac07259",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Nägel auffüllen",
+     "label": "Услуга в отзыве",
+     "hint": "Caroline Nägel auffüllen",
+     "n": 6,
+     "grp": 311480
+    },
+    {
+     "k": "bew-e073ce09",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "«Tetiana hat eine Professionalität – einmalig.»",
+     "label": "Текст отзыва",
+     "hint": "C Caroline Nägel auffüllen ★★★★★ «Tetiana hat eine Professionalität – einmalig.»",
+     "n": 6,
+     "grp": 311480
+    },
+    {
+     "k": "bew-6ef16f6a",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Remo",
+     "label": "Имя",
+     "hint": "Remo Pediküre",
+     "n": 4,
+     "grp": 312080
+    },
+    {
+     "k": "bew-a7f5f20e",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Pediküre",
+     "label": "Услуга в отзыве",
+     "hint": "Remo Pediküre",
+     "n": 4,
+     "grp": 312080
+    },
+    {
+     "k": "bew-e7502d0b",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "«Wie immer perfekt vorbereitet und gute saubere Arbeit von Tetiana. Neuerdings auch mit grünem Kaffee.»",
+     "label": "Текст отзыва",
+     "hint": "R Remo Pediküre ★★★★★ «Wie immer perfekt vorbereitet und gute saubere Arbeit von Tetiana. Neuerdings auch mit grünem Kaffee.»",
+     "n": 4,
+     "grp": 312080
+    },
+    {
+     "k": "bew-50d90bf9",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Remo",
+     "label": "Имя",
+     "hint": "Remo Pediküre",
+     "n": 4,
+     "grp": 315353
+    },
+    {
+     "k": "bew-cc697d3d",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "Pediküre",
+     "label": "Услуга в отзыве",
+     "hint": "Remo Pediküre",
+     "n": 4,
+     "grp": 315353
+    },
+    {
+     "k": "bew-dc2e61bf",
+     "sec": "bewertungen",
+     "kind": "text",
+     "v": "«Tetiana ist eine sehr liebenswürdige Person, die ihre Arbeit stets kompetent und mit Umsicht erledigt.»",
+     "label": "Текст отзыва",
+     "hint": "R Remo Pediküre ★★★★★ «Tetiana ist eine sehr liebenswürdige Person, die ihre Arbeit stets kompetent und mit Umsicht erledigt.»",
+     "n": 4,
+     "grp": 315353
+    }
+   ]
+  },
+  {
+   "id": "ueber-mich",
+   "title": "7. Обо мне",
+   "fields": [
+    {
+     "k": "ueb-a849d965",
+     "sec": "ueber-mich",
+     "kind": "text",
+     "v": "Über mich",
+     "label": "Надзаголовок",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "ueb-a658b7f2",
+     "sec": "ueber-mich",
+     "kind": "text",
+     "v": "Wer ist",
+     "label": "Заголовок",
+     "hint": "Wer ist Tetiana?",
+     "n": 1,
+     "grp": 330105
+    },
+    {
+     "k": "ueb-2a26c021",
+     "sec": "ueber-mich",
+     "kind": "text",
+     "v": "Tetiana?",
+     "label": "Заголовок",
+     "hint": "Wer ist Tetiana?",
+     "n": 1,
+     "grp": 330105
+    },
+    {
+     "k": "ueb-1315a5da",
+     "sec": "ueber-mich",
+     "kind": "rich",
+     "v": "Seit 2012 pflege ich Hände und Füsse – und <b>liebe es noch immer</b>. In der Ukraine habe ich ein eigenes Studio mit einem Team von 5 Mitarbeitenden geführt und über 2000 Kundinnen und Kunden betreut.",
+     "label": "Текст",
+     "hint": "",
+     "n": 1,
+     "grp": 0,
+     "tag": "b"
+    },
+    {
+     "k": "ueb-5654cd9b",
+     "sec": "ueber-mich",
+     "kind": "rich",
+     "v": "Für Sie heisst das: Ich sehe schnell, <b>was Ihre Nägel und Ihre Haut brauchen</b>. Im Studio in Näfels treffen Sie jedes Mal dieselbe Person, die Ihre Wünsche kennt und sich Zeit für Sie nimmt.",
+     "label": "Текст",
+     "hint": "",
+     "n": 1,
+     "grp": 0,
+     "tag": "b"
+    },
+    {
+     "k": "ueb-9f7ae3b5",
+     "sec": "ueber-mich",
+     "kind": "rich",
+     "v": "Sie sollen sich sicher fühlen: mit <b>steriler Arbeit, ehrlicher Beratung</b> und einem Ergebnis, das lange hält.",
+     "label": "Текст",
+     "hint": "",
+     "n": 1,
+     "grp": 0,
+     "tag": "b"
+    },
+    {
+     "k": "ueb-519fa370",
+     "sec": "ueber-mich",
+     "kind": "text",
+     "v": "Termin buchen",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 2,
+     "grp": 0
+    },
+    {
+     "k": "img:um-6.webp",
+     "sec": "ueber-mich",
+     "kind": "img",
+     "v": "um-6.webp",
+     "label": "Фото",
+     "hint": "Tetiana, Porträt",
+     "n": 1,
+     "grp": 331649
+    }
+   ]
+  },
+  {
+   "id": "kontakt",
+   "title": "8. Контакт и подвал",
+   "fields": [
+    {
+     "k": "kon-3b295744",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Kontakt",
+     "label": "Надзаголовок",
+     "hint": "Kontakt Wo ist das Nagelstudio in Näfels? Das Studio liegt an der Bahnhofstrasse 18, 8752 Näfels im Kanton Glarus, mit Parkplätzen beim Haus",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "kon-124f8f8e",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Wo ist das",
+     "label": "Заголовок",
+     "hint": "Wo ist das Nagelstudio in Näfels?",
+     "n": 1,
+     "grp": 352101
+    },
+    {
+     "k": "kon-eb707b03",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Nagelstudio",
+     "label": "Заголовок",
+     "hint": "Wo ist das Nagelstudio in Näfels?",
+     "n": 1,
+     "grp": 352101
+    },
+    {
+     "k": "kon-9994ba4a",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "in Näfels?",
+     "label": "Заголовок",
+     "hint": "Wo ist das Nagelstudio in Näfels?",
+     "n": 1,
+     "grp": 352101
+    },
+    {
+     "k": "kon-1783b515",
+     "sec": "kontakt",
+     "kind": "rich",
+     "v": "Das Studio liegt an der <b>Bahnhofstrasse 18, 8752 Näfels</b> im Kanton Glarus, mit Parkplätzen beim Haus und Lift im Gebäude.",
+     "label": "Текст",
+     "hint": "Kontakt Wo ist das Nagelstudio in Näfels? Das Studio liegt an der Bahnhofstrasse 18, 8752 Näfels im Kanton Glarus, mit Parkplätzen beim Haus",
+     "n": 1,
+     "grp": 0,
+     "tag": "b"
+    },
+    {
+     "k": "kon-a78efc36",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Termin buchen",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "kon-e6183460",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Route planen",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "kon-27139b29",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Beauty in every detail",
+     "label": "Текст",
+     "hint": "Beauty in every detail Adresse Bahnhofstrasse 18, 8752 Näfels Anreise Parkplätze beim Haus, Lift im Gebäude Termine Freie Zeiten auf Treatwe",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "kon-e4058fe0",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Adresse",
+     "label": "Подпись",
+     "hint": "Adresse Bahnhofstrasse 18, 8752 Näfels",
+     "n": 1,
+     "grp": 353368
+    },
+    {
+     "k": "kon-8b81a2f0",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Bahnhofstrasse 18, 8752 Näfels",
+     "label": "Текст",
+     "hint": "Adresse Bahnhofstrasse 18, 8752 Näfels",
+     "n": 1,
+     "grp": 353368
+    },
+    {
+     "k": "kon-b004334d",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Anreise",
+     "label": "Подпись",
+     "hint": "Anreise Parkplätze beim Haus, Lift im Gebäude",
+     "n": 1,
+     "grp": 353647
+    },
+    {
+     "k": "kon-c5fa39ce",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Parkplätze beim Haus, Lift im Gebäude",
+     "label": "Текст",
+     "hint": "Anreise Parkplätze beim Haus, Lift im Gebäude",
+     "n": 1,
+     "grp": 353647
+    },
+    {
+     "k": "kon-1b98b402",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Termine",
+     "label": "Подпись",
+     "hint": "Termine Freie Zeiten auf Treatwell",
+     "n": 1,
+     "grp": 353994
+    },
+    {
+     "k": "kon-ab1c156f",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Freie Zeiten auf Treatwell",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 1,
+     "grp": 353994
+    },
+    {
+     "k": "kon-97b1a7e4",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "WhatsApp",
+     "label": "Подпись",
+     "hint": "WhatsApp +41 79 867 01 57",
+     "n": 1,
+     "grp": 354341
+    },
+    {
+     "k": "kon-a242388f",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Instagram",
+     "label": "Подпись",
+     "hint": "Instagram @glarus.nails.tatiana",
+     "n": 1,
+     "grp": 354749
+    },
+    {
+     "k": "kon-a4d37d1d",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "@glarus.nails.tatiana",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 1,
+     "grp": 354749
+    },
+    {
+     "k": "kon-7af14d6e",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "© 2026 glarus.nails.tatiana · Beauty in every detail",
+     "label": "Текст",
+     "hint": "© 2026 glarus.nails.tatiana · Beauty in every detail Ihr Besuch Hygiene Arbeiten Preise Bewertungen Über mich Impressum Datenschutz Aktualis",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "kon-7a1ac8f5",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Ihr Besuch",
+     "label": "Пункт меню",
+     "hint": "",
+     "n": 1,
+     "grp": 355278
+    },
+    {
+     "k": "kon-485c8738",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Hygiene",
+     "label": "Пункт меню",
+     "hint": "",
+     "n": 1,
+     "grp": 355278
+    },
+    {
+     "k": "kon-6d8bfe3b",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Arbeiten",
+     "label": "Пункт меню",
+     "hint": "",
+     "n": 1,
+     "grp": 355278
+    },
+    {
+     "k": "kon-b417dc70",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Preise",
+     "label": "Пункт меню",
+     "hint": "",
+     "n": 1,
+     "grp": 355278
+    },
+    {
+     "k": "kon-e0399a51",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Bewertungen",
+     "label": "Пункт меню",
+     "hint": "",
+     "n": 1,
+     "grp": 355278
+    },
+    {
+     "k": "kon-18624df3",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Über mich",
+     "label": "Пункт меню",
+     "hint": "",
+     "n": 1,
+     "grp": 355278
+    },
+    {
+     "k": "kon-e47dd924",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Impressum",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "kon-e1e745f7",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Datenschutz",
+     "label": "Кнопка / ссылка",
+     "hint": "",
+     "n": 1,
+     "grp": 0
+    },
+    {
+     "k": "kon-5e6861c6",
+     "sec": "kontakt",
+     "kind": "text",
+     "v": "Aktualisiert: November 2026",
+     "label": "Текст",
+     "hint": "Impressum Datenschutz Aktualisiert: November 2026",
+     "n": 1,
+     "grp": 0
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "href": "https://buchung.treatwell.ch/ort/glarus-nails-tetiana/",
+   "texts": [
+    "Termin buchen",
+    "Termin buchen →",
+    "Freie Termine ansehen →"
+   ]
+  },
+  {
+   "href": "https://www.treatwell.ch/ort/glarus-nails-tetiana/",
+   "texts": [
+    "5.0 ★★★★★",
+    "Alle 64 Bewertungen lesen →"
+   ]
+  },
+  {
+   "href": "https://wa.me/41798670157",
+   "texts": [
+    "+41 79 867 01 57"
+   ]
+  },
+  {
+   "href": "https://www.instagram.com/glarus.nails.tatiana",
+   "texts": [
+    "@glarus.nails.tatiana",
+    "Mehr auf Instagram"
+   ]
+  },
+  {
+   "href": "https://www.google.com/maps/dir/?api=1&destination=Bahnhofstrasse+18%2C+8752+N%C3%A4fels",
+   "texts": [
+    "Route planen"
+   ]
+  }
+ ]
+}
