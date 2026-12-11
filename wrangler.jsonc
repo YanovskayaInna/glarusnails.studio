@@ -1,10 +1,16 @@
 {
-  // Cloudflare Workers: сайт состоит только из статических файлов в корне репозитория
+  // Cloudflare Workers: сайт = статические файлы в корне репозитория + небольшой worker.js для админки (/admin)
   "name": "glarusnails-studio",
+  "main": "worker.js",
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": "./",
+    "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "none"
-  }
+    "not_found_handling": "none",
+    // worker.js запускается только для главной (правки из админки), API админки и загруженных фото
+    "run_worker_first": ["/", "/index.html", "/api/cms/*", "/media/*"]
+  },
+  // Хранилище правок и фото из админки. id не указан: Cloudflare создаст его сам при первом деплое.
+  "kv_namespaces": [{ "binding": "CMS" }]
 }
